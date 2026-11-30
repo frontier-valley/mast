@@ -429,7 +429,7 @@
   bundle imports its own chunks by relative specifier — `from "./sun-XXXX.js"` — so pinning the
   entry file name pins the whole engine.
 
-  `assets/valley-Bb7f3qTT.js` is substituted by `enginePin()` in vite.config.ts with what rollup emitted;
+  `assets/valley-CQRboD8k.js` is substituted by `enginePin()` in vite.config.ts with what rollup emitted;
   the tag below exists so vite can find the entry at all, and that same plugin strips it, or the
   page would run two engines in one tab.
 
@@ -441,7 +441,7 @@
   vite leaves alone.
 -->
 <script>
-  const CURRENT = 'assets/valley-Bb7f3qTT.js';
+  const CURRENT = 'assets/valley-CQRboD8k.js';
   const root = document.documentElement;
 
   /** Put one engine on the page, and say on the page which one was asked for. */
@@ -474,6 +474,23 @@
     return found;
   };
 
+  /*
+   * A PIN IS ONE OF THIS MAST'S OWN ENGINES OR IT IS NOTHING. `?episode=` may name a file on any
+   * site that answers CORS, and until 29 Nov 2026 whatever bundle that file named was put on this
+   * page as a module script, to run with the page's privileges (Astra's codebase review, 18 Nov
+   * 2026, finding 3). Every pin the producer and pin-history.mjs have ever written is an entry file
+   * `assets/valley-<hash>.js`, so that is all a pin may be, resolved against this page and on its
+   * origin. Anything else is refused aloud and the page loads the current engine unpinned, as for a
+   * missing pin. `npm run check:pin-origin` runs this loader against hostile pins.
+   */
+  const PIN = /^assets\/valley-[A-Za-z0-9_-]+\.js$/;
+  const trusted = (b) => {
+    if (typeof b !== 'string') return false;
+    if (PIN.test(b) && new URL(b, location.href).origin === location.origin) return true;
+    console.warn('engine pin refused: not one of this mast\'s own engines', b);
+    return false;
+  };
+
   const episode = new URLSearchParams(location.search).get('episode');
   if (episode === null) {
     // A live valley is not a recording of anything; it runs on the engine that is deployed.
@@ -502,7 +519,7 @@
           name = file.episode;
           file = await grab(base + file.episode);
         }
-        if (file !== null && file.engine && typeof file.engine.bundle === 'string') {
+        if (file !== null && file.engine && trusted(file.engine.bundle)) {
           bundle = file.engine.bundle;
           asked = typeof file.engine.commit === 'string' ? file.engine.commit : name;
         } else {
@@ -510,7 +527,7 @@
           // a mast that has not carried it yet — and a missing sidecar is unpinned, not an error.
           const side = await grab(base + 'engines.json');
           const row = side === null ? null : side[name];
-          if (row && typeof row.bundle === 'string') {
+          if (row && trusted(row.bundle)) {
             bundle = row.bundle;
             asked = typeof row.commit === 'string' ? row.commit : row.bundle.replace(/^.*\/|\.js$/g, '');
           }
