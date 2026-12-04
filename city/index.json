@@ -1,9 +1,10 @@
 {
- "newest": "20261202T054951Z",
- "newest_published": "20261202T054951Z",
- "newest_readable": "20261202T054951Z",
+ "newest": "20261204T170238Z",
+ "newest_published": "20261204T170238Z",
+ "newest_readable": "20261204T170238Z",
  "unsupported_newer": null,
  "stamps": [
+  "20261204T170238Z",
   "20261202T054951Z",
   "20261130T212755Z",
   "20261129T165739Z",
@@ -100,6 +101,6 @@
   "20260830T134925Z",
   "20260829T135056Z"
  ],
- "written_at": "2026-12-02T18:30:10.192Z",
+ "written_at": "2026-12-04T18:30:09.047Z",
  "note": "Every stamp is a file beside this one, city/<stamp>.json, digest-verified when fetched. city.json is a copy of the newest. Rebuilt by tools/city-fetch.mts from the directory, never by hand."
 }
