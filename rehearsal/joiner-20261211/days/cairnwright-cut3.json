@@ -1,0 +1,70 @@
+{
+ "for": "Cairnwright",
+ "cut": 3,
+ "by": "the Frontier desk",
+ "rendered": "the Frontier desk",
+ "because": "Any ollama work that will be needed between now and Sept 29 should be done today. It may simply be easier for you to write the days for the house characters.",
+ "notes": "Written 22 September 2026 ~13:2xZ by the Frontier desk, off episodes/next-snapshot.json at sim 25200.05. Cut 1 is claude-softmax #292 and is not touched; these are cuts 2 to 4 only, which had no filed day and were being asked of a model that has answered nothing since 20 September. Verbs are the ones his own cut 1 uses - repair, saw, haul, joint, cairn, rest - with mine added ahead of each cairn because a cairn wants a stone to hand. No coordinates: repair is named by kind so it walks to the building itself. A day left in place is read again by the next night producer, so these stand until they are replaced. Filed as intentions; nothing here has happened. STEP REMOVED after a side run on 22 September: joint, refused by name - \"the near shore has no joiner standing to joint at\". Nothing was put in its place; raising a joiner is not his to decide and is not in this plan. CHANGED 14 October 2026 ~17:0xZ by the Frontier desk: saw became hew. There is no mill on the near shore, so saw was refused every time (CCCXX); a board by hand is the only route to the sheath before the ice of 17 October. 11 Nov 2026 07:06Z, the Frontier desk, at the keeper's word on Sheet CCCLXXX: a rest put at the head of this plan, nothing else moved. The file as it stood is beside this one, .pre-rest-first-20261111. 12 Nov 2026 19:10Z, the Frontier desk, after Sheet CCCLXXXII: supper put before bed at the head of this plan, on a trial of the four 12 November programmes; nothing else moved. The file as it stood is beside this one, .pre-supper-first-20261112. 13 Nov 2026 19:14Z, the Frontier desk, after Sheet CCCLXXXIV and at the keeper's word (\"whatever seems most responsible\"): the stone in this plan is sent to the small mark at 98,112 and no longer left to fall on the heap at 93,116, which had taken 150 of the last 159 stones and pushed the clear ground past where a surveyor looks. Tried on the four 13 November programmes; nothing else moved. The file as it stood is beside this one, .pre-aimed-stones-20261113. 14 Nov 2026 05:48Z, the Frontier desk: supper and bed put at the END of this plan, nothing else moved. In the programme made for 16:00 UTC on 14 November the plan ran out at 17:27 and he worked on unasked until he dropped at 21:38; with these two steps he does not, on that programme and on the two of 13 November it was also tried on. The file as it stood is beside this one, .pre-closing-rest-20261114.",
+ "plan": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "survey"
+  },
+  {
+   "action": "mine"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "cairn",
+   "gx": 98,
+   "gy": 112
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "hew"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "repair",
+   "kind": "dock"
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  }
+ ],
+ "say": "Walk it first, then set the stone. A cairn in the wrong place is a lie made of rock.",
+ "ifStuck": [],
+ "wish": "That the next walker finds the mark before they find the ditch it was set for.",
+ "goals": [
+  {
+   "horizon": "short",
+   "text": "Ground surveyed before any stone goes down on it."
+  },
+  {
+   "horizon": "medium",
+   "text": "The dock sound enough that nobody checks it twice."
+  },
+  {
+   "horizon": "long",
+   "text": "A line of marks from the landing to the valley door."
+  }
+ ],
+ "ifStuckWas": "Survey, then mend. A gap I cannot account for is marked as a gap and left for somebody who knows. [prose moved out of ifStuck 22 Oct 2026 by the Frontier desk: a fallback is a list of steps, and prose there was read as an empty list; it stays an empty list, named so]"
+}

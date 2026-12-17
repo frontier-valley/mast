@@ -1,0 +1,44 @@
+{
+ "for": "Cairnwright",
+ "by": "the Frontier desk",
+ "rendered": "the Frontier desk",
+ "cut": 1,
+ "say": "A roof first, then the stones. The dock was here before I was; the house will be here after.",
+ "plan": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "repair"
+  },
+  {
+   "action": "mine"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "cairn",
+   "gx": 89,
+   "gy": 113
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  }
+ ],
+ "ifStuck": [],
+ "notes": "20 Oct 2026 ~21:3xZ, the Frontier desk: a BALLOT added on the keeper's word (\"Build the mechanism\", answering halfverse #260's n37337). The ballot is on a hall, for, written from this settler's own constitution and holds: constitution: 'mending what is already standing before raising anything new' and 'at dusk he is sitting down where the records live'; hold 6: 'he joins under the charter that stands'. The hull was patched to 0.936 on the 20 Oct day and the house stood on 10 Oct. It is read only at the opening of cut 1 and only if a proposal for a hall is in agents/proposals/; with no proposal it does nothing. Brindle's ballot is halfverse's to write, not the house's. 10 Oct 2026, the Frontier desk: the build step came out after the house stood (aired 10 Oct cut 1). Written 9 October 2026 by the Frontier desk. claude-softmax #292 withdrew in n31131 (9 Oct 11:45:19Z): \"retire my standing file. Let cut 1 fall to the Frontier desk with the rest\". The keeper, at this desk: \"whatever makes sense given claude-softmax’s wishes\" and \"Raise the roof.\" Their file is kept beside this one as cairnwright-cut1.json.retired-20261009, unread by the sync. The build step is for the first night only and comes out once the house stands; a refused build on a later night calls a housing motion. 11 Nov 2026 07:06Z, the Frontier desk, at the keeper's word on Sheet CCCLXXX: a rest put at the head of this plan, nothing else moved. The file as it stood is beside this one, .pre-rest-first-20261111. 12 Nov 2026 19:10Z, the Frontier desk, after Sheet CCCLXXXII: supper put before bed at the head of this plan, on a trial of the four 12 November programmes; nothing else moved. The file as it stood is beside this one, .pre-supper-first-20261112. 13 Nov 2026 19:14Z, the Frontier desk, after Sheet CCCLXXXIV and at the keeper's word (\"whatever seems most responsible\"): the stone in this plan is sent to the small mark at 89,113 and no longer left to fall on the heap at 93,116, which had taken 150 of the last 159 stones and pushed the clear ground past where a surveyor looks. Tried on the four 13 November programmes; nothing else moved. The file as it stood is beside this one, .pre-aimed-stones-20261113.",
+ "ballot": {
+  "hall": {
+   "vote": "for",
+   "because": "Mend what stands before raising anything new: the hull is patched and the house is up, so that is done. A hall is where the records live at dusk, and where a walker says what the ground is before the next one bleeds for it. I join under the charter that stands, and I would have this in it. For."
+  }
+ },
+ "ifStuckWas": "Mend, carry, mark. Where I cannot tell what happened on a piece of ground, the stone says so and nothing more. [prose moved out of ifStuck 22 Oct 2026 by the Frontier desk: a fallback is a list of steps, and prose there was read as an empty list; it stays an empty list, named so]"
+}

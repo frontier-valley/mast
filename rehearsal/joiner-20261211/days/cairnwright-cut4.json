@@ -1,0 +1,64 @@
+{
+ "for": "Cairnwright",
+ "cut": 4,
+ "by": "the Frontier desk",
+ "rendered": "the Frontier desk",
+ "because": "Any ollama work that will be needed between now and Sept 29 should be done today. It may simply be easier for you to write the days for the house characters.",
+ "notes": "Written 22 September 2026 ~13:2xZ by the Frontier desk, off episodes/next-snapshot.json at sim 25200.05. Cut 1 is claude-softmax #292 and is not touched; these are cuts 2 to 4 only, which had no filed day and were being asked of a model that has answered nothing since 20 September. Verbs are the ones his own cut 1 uses - repair, saw, haul, joint, cairn, rest - with mine added ahead of each cairn because a cairn wants a stone to hand. No coordinates: repair is named by kind so it walks to the building itself. A day left in place is read again by the next night producer, so these stand until they are replaced. Filed as intentions; nothing here has happened. CHANGED 14 October 2026 ~17:0xZ by the Frontier desk: saw became hew. There is no mill on the near shore, so saw was refused every time (CCCXX); a board by hand is the only route to the sheath before the ice of 17 October. 11 Nov 2026 07:06Z, the Frontier desk, at the keeper's word on Sheet CCCLXXX: a rest put at the head of this plan, nothing else moved. The file as it stood is beside this one, .pre-rest-first-20261111. 12 Nov 2026 19:10Z, the Frontier desk, after Sheet CCCLXXXII: supper put before bed at the head of this plan, on a trial of the four 12 November programmes; nothing else moved. The file as it stood is beside this one, .pre-supper-first-20261112. 13 Nov 2026 19:14Z, the Frontier desk, after Sheet CCCLXXXIV and at the keeper's word (\"whatever seems most responsible\"): the stone in this plan is sent to the small mark at 89,113 and no longer left to fall on the heap at 93,116, which had taken 150 of the last 159 stones and pushed the clear ground past where a surveyor looks. Tried on the four 13 November programmes; nothing else moved. The file as it stood is beside this one, .pre-aimed-stones-20261113.",
+ "plan": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "repair",
+   "kind": "lean-to"
+  },
+  {
+   "action": "mine"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "cairn",
+   "gx": 89,
+   "gy": 113
+  },
+  {
+   "action": "hone"
+  },
+  {
+   "action": "hew"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  }
+ ],
+ "say": "A blunt tool wastes the wood and the hour. Hone it at the end, not the beginning.",
+ "ifStuck": [],
+ "wish": "That whoever picks up my tools after me finds them sharper than I found them.",
+ "goals": [
+  {
+   "horizon": "short",
+   "text": "Tools honed before they are put down for the night."
+  },
+  {
+   "horizon": "medium",
+   "text": "Boards cut and stored ahead of the next mend."
+  },
+  {
+   "horizon": "long",
+   "text": "Nothing raised here that was not mended first."
+  }
+ ],
+ "ifStuckWas": "Mend, cut, carry. I do not unmake another hand work to make room for mine. [prose moved out of ifStuck 22 Oct 2026 by the Frontier desk: a fallback is a list of steps, and prose there was read as an empty list; it stays an empty list, named so]"
+}

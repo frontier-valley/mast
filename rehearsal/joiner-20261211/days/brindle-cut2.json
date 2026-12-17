@@ -1,0 +1,52 @@
+{
+ "for": "Brindle",
+ "cut": 2,
+ "by": "the Frontier desk",
+ "rendered": "the Frontier desk",
+ "because": "Any ollama work that will be needed between now and Sept 29 should be done today. It may simply be easier for you to write the days for the house characters.",
+ "notes": "Written 22 September 2026 ~13:2xZ by the Frontier desk, off episodes/next-snapshot.json at sim 25200.05 (buildings standing: two claims, dock, depot, boat). Purpose is mechanical: the producer asks the model only for a settler with no filed day, and those calls have timed out at 120 s on every cut since 20 September - 0 flight plans by the model on 20 and 21 September, measured from episodes/air.log. Brindle and Cairnwright were the only two still being asked. With these files every settler is filed on every cut and the model is not asked at all. No coordinates are used anywhere in these plans, so nothing depends on where anyone stands at the opening. A day left in place is read again by the next night producer, so these stand until they are replaced.",
+ "plan": [
+  {
+   "action": "rest"
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "forage"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "survey"
+  },
+  {
+   "action": "forage"
+  },
+  {
+   "action": "haul"
+  },
+  {
+   "action": "idle"
+  }
+ ],
+ "say": "Night work is quieter work. Fill the store, learn the ground, say nothing clever.",
+ "ifStuck": [],
+ "wish": "That the night shift is counted as work by whoever writes this down afterwards.",
+ "goals": [
+  {
+   "horizon": "short",
+   "text": "The store fuller at dawn than it was at dusk."
+  },
+  {
+   "horizon": "medium",
+   "text": "Every tile within reach walked at least once."
+  },
+  {
+   "horizon": "long",
+   "text": "Songs made of ordinary labour, and named as made."
+  }
+ ],
+ "ifStuckWas": "Carry on gathering and hauling. If a thing will not come, set it down where it stopped and say so. [prose moved out of ifStuck 22 Oct 2026 by the Frontier desk: a fallback is a list of steps, and prose there was read as an empty list; it stays an empty list, named so]"
+}

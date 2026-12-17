@@ -1,0 +1,67 @@
+{
+ "for": "Seafarer",
+ "by": "the keeper",
+ "rendered": "the Frontier desk",
+ "cut": 4,
+ "because": "Carried for 21 September 2026 by the Frontier desk on 20 September, at the keeper’s standing order, from the set that aired on 20 September; no new orders were given. Nothing was changed in this file but this sentence. Before that: Carried for 20 September 2026 by the Frontier desk on 19 September, from the keeper’s 18 September set; no new orders were given. The keeper, standing order of 10 September 2026: \"From now on you will file full 6-valley days for seafarer, relay, weathervane.\" Carried from the keeper of 12 September 2026: \"Still no raisings though.\" The whole 18 September set is written the day before it airs, because the nightly reads agents/days once at the top of its ~03:41Z run and a re-cut cannot reach cut 1.",
+ "notes": "Written 17 September 2026, ~15:5xZ, off episodes/next-snapshot.json at sim 19200.05 — the end of the 17 September programme, which is what 18 September cut 1 opens on. THE STORES ARE FULL: town 0 stock is {wood 125, stone 11, ore 1, food 9, plank 32} = 178 held, and roomInStores over the standing places (HOLDS, sim.ts:1451 — claim 12, claim 12, depot 140, boat 16) is 180, so TWO places are free and a haul stacks on the ground. So no haul and no storing step is filed for anybody: this day is written to spend the stores down rather than fill them. The two verbs that take goods back out are draw and repair (repair pays out of the stores, sim.ts:11680), and both are filed. On the stack outside: {wood 56, stone 35, food 66}; 186 food has already spoiled and 1356 loads have gone on the ground. Buildings, all progress 1: claim 95,114 at 0.859; claim 98,115 at 0.912; dock 98,121 at 0.868; depot 90,113 at 0.914; boat 101,118 at 0.865 — every one over SOUND (0.85, sim.ts:1226) at the opening, so NO repair is filed on cut 1; wear is 0.00008 a sim-second over madeWell (sim.ts:12855) and a side run decided which cuts a repair lands on. Boons: [ledger, notices, survey, teaching, waymarks] — waymarks is agreed so survey runs and lays nothing; no upkeep, no care, no mediation, no roads, and the flock is empty, so hone, care, mediate, pave and tend would each be refused and none is filed; craft is not filed. No raising verb is filed (build, cairn, pave, plant, strip). Standings 102,122 and 104,127 are both still nameless and stay so. hold is carried verbatim off each settler in next-snapshot.json. No constitution field is filed. 11 Nov 2026 07:06Z, the Frontier desk, at the keeper's word on Sheet CCCLXXX: a rest put at the head of this plan, nothing else moved. The file as it stood is beside this one, .pre-rest-first-20261111. 12 Nov 2026 19:10Z, the Frontier desk, after Sheet CCCLXXXII: supper put before bed at the head of this plan, on a trial of the four 12 November programmes; nothing else moved. The file as it stood is beside this one, .pre-supper-first-20261112.",
+ "say": "Two places out there keep themselves without me, and they can go on doing it. I sit with my own hull instead.",
+ "hold": [
+  "Get her floating out of the timber you landed with, and do it on the first day.",
+  "She is the store. What the company gathers goes in her, and what she carried goes with whoever is walking.",
+  "You cannot name what anybody marks. A standing wants somebody else to come back to it.",
+  "Raise nothing yourself but the dock. The lean-to is theirs to put up; the hull is yours to keep."
+ ],
+ "plan": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "goto",
+   "gx": 98,
+   "gy": 121
+  },
+  {
+   "action": "idle"
+  },
+  {
+   "action": "goto",
+   "gx": 101,
+   "gy": 118
+  },
+  {
+   "action": "idle"
+  },
+  {
+   "action": "glean",
+   "item": "food",
+   "qty": 3
+  },
+  {
+   "action": "give",
+   "to": "npc-05",
+   "item": "food",
+   "qty": 2
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  }
+ ],
+ "ifStuck": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "idle"
+  }
+ ]
+}

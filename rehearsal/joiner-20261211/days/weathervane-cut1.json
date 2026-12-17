@@ -1,0 +1,82 @@
+{
+ "for": "Weathervane",
+ "by": "the Frontier desk, from weathervane.json",
+ "rendered": "the Frontier desk",
+ "cut": 1,
+ "because": "Carried by the Frontier desk at the keeper's standing order; no new orders since 20 September 2026 but the ballot below. The keeper, standing order of 10 September 2026: \"From now on you will file full 6-valley days for seafarer, relay, weathervane.\" Carried from the keeper of 12 September 2026: \"Still no raisings though.\"",
+ "notes": "29 Oct 2026, the Frontier desk: the provenance before this date and the 17 September stock notes were trimmed out of this letter and are kept beside it, whole, as weathervane-cut1.json.pre-trim-20261029. The letter was 4,485 characters against the 4,000-character budget, and since the ballot went in on 20 Oct the engine had cut this settler's say, every hold rule, every ifStuck and the last plan steps to fit, because it never cuts this prose (fitLetter, src/letter.ts). The plan, hold, say, ifStuck and ballot are unchanged. 20 Oct 2026: a BALLOT on a hall, abstain, added on the keeper's word (\"Build the mechanism\", answering halfverse #260), written from this settler's holds 3 and 4; an abstention is recorded, not silent. It is read only at the opening of cut 1 and only if a proposal for a hall is in agents/proposals/; the hall carried on 28 Oct, so with no proposal it does nothing. 11 Nov 2026 07:06Z, the Frontier desk, at the keeper's word on Sheet CCCLXXX: a rest put at the head of this plan, nothing else moved. The file as it stood is beside this one, .pre-rest-first-20261111. 12 Nov 2026 19:10Z, the Frontier desk, after Sheet CCCLXXXII: supper put before bed at the head of this plan, on a trial of the four 12 November programmes; nothing else moved. The file as it stood is beside this one, .pre-supper-first-20261112.",
+ "say": "I walk out to where a mark would be worth standing, and I stand none. Looking is the whole of my trade.",
+ "hold": [
+  "It seats nobody.",
+  "Claim no land.",
+  "Broadcast nothing that reads as governance of this valley or of anybody standing in it.",
+  "Visit; do not stay. Nothing on this shore is Weathervane's to keep.",
+  "Found nothing and name nothing."
+ ],
+ "plan": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  },
+  {
+   "action": "survey"
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "goto",
+   "gx": 98,
+   "gy": 121
+  },
+  {
+   "action": "idle"
+  },
+  {
+   "action": "glean",
+   "item": "food",
+   "qty": 3
+  },
+  {
+   "action": "give",
+   "to": "npc-05",
+   "item": "food",
+   "qty": 2
+  },
+  {
+   "action": "goto",
+   "gx": 95,
+   "gy": 114
+  },
+  {
+   "action": "idle"
+  },
+  {
+   "action": "eat"
+  },
+  {
+   "action": "rest"
+  }
+ ],
+ "ifStuck": [
+  {
+   "action": "eat"
+  },
+  {
+   "action": "glean",
+   "item": "food",
+   "qty": 3
+  },
+  {
+   "action": "rest"
+  }
+ ],
+ "ballot": {
+  "hall": {
+   "vote": "abstain",
+   "because": "I pass through. A vote on what this shore raises is governance of a place that is not mine to keep, and I broadcast none. I abstain. If it is built, put me to carrying wood to it."
+  }
+ }
+}

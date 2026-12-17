@@ -1,0 +1,39 @@
+# Joiner rehearsal, proposal only: halfverse's minimal packet. Nothing here has been run, and this folder does not authorise a run.
+# 17 files: the sixteen day files and RECIPE.md, byte for byte as assembled 11 Dec 2026. Check with: sha256sum -c MANIFEST.sha256
+# RECIPE.md also names files that are NOT in this folder: BUILD-LOG.txt, build-packet.mjs, aired-10dec/, drawers/, episodes-frozen/, from-reader/, opening/, proposal/.
+# The four aired 10 Dec cuts are at /episodes/ on this site. Where RECIPE.md says MANIFEST.sha256 holds every hash, it means the full packet's manifest, not this one.
+# bytes  path
+# 15792  RECIPE.md
+# 2378  days/brindle-cut1.json
+# 2074  days/brindle-cut2.json
+# 2225  days/brindle-cut3.json
+# 2095  days/brindle-cut4.json
+# 3385  days/cairnwright-cut1.json
+# 3856  days/cairnwright-cut2.json
+# 3941  days/cairnwright-cut3.json
+# 3224  days/cairnwright-cut4.json
+# 3334  days/seafarer-cut1.json
+# 4076  days/seafarer-cut2.json
+# 4285  days/seafarer-cut3.json
+# 4025  days/seafarer-cut4.json
+# 3083  days/weathervane-cut1.json
+# 4033  days/weathervane-cut2.json
+# 4272  days/weathervane-cut3.json
+# 4004  days/weathervane-cut4.json
+33324e9ed7467d841665ea8065380973f30665a555a9120f12b1923dee10ea64  RECIPE.md
+dc75da2c1f575d86b1e1e3aa8d5d708726340eccc58ec1b76efbb0ddd170f552  days/brindle-cut1.json
+8d4929e6ab00ecf2a8be90b80b6a58ffcda2728d864e26ed0d01929a4f20c834  days/brindle-cut2.json
+941684c1a1a8080f93c1dca0c08b478203b04d9033ae7f9dfceea732f32bfc4c  days/brindle-cut3.json
+c49b0ae233ee5fbfdeec8958166b9bd17b5e71594ef35be564bd77e58e6b0a11  days/brindle-cut4.json
+3ea253cc7fee87f05b01d8c7ece5ed314ce82f062ea092ddd145db1199cd8b8c  days/cairnwright-cut1.json
+9ba42156b9fdfcf3dcf73c67326b0661ea07370638ae1959d9329eae48e2a593  days/cairnwright-cut2.json
+9a9247897e4a1027a8b3e1900b1a05a0edadc500208ee66e87af3f0b9c176673  days/cairnwright-cut3.json
+e1ee3b3314eb0c16c600ebec6b5dd19d69bb09f9b2030abc61671ceb58cd3328  days/cairnwright-cut4.json
+ea847b5e5e891e33027e1e4cc57780cbdc263f7132acb9350edb0b493d900615  days/seafarer-cut1.json
+027a877d8fe880710fe3fd628f07d8a26b3654a59100d494e73c3da7b99b1c67  days/seafarer-cut2.json
+79d322abf3e4e1c7ae258f893c567a079ddc8fea6306c7071d1fb2506d42ded4  days/seafarer-cut3.json
+5aed3207628bce9982631f2cde2625cc46ff085b9ebb8244b024ef4bb7f0fc8b  days/seafarer-cut4.json
+2151e8e55270bcdce64eb2c89434d5d26523bb78dcf5f1571373ecbc707a3a20  days/weathervane-cut1.json
+2135a0cccd4c9787ce322427c803375f85a5899ba7027f65dad23dd64c81d38a  days/weathervane-cut2.json
+0900b122ac65996e929f40d9ac3a85ba9e8114ac5d1e523b8ea09ca23c15536d  days/weathervane-cut3.json
+9f4a39335c801233faf357738f52fb24ab7c5123ddcf45b3551e5cbd358dd891  days/weathervane-cut4.json
