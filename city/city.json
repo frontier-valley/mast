@@ -1,26 +1,26 @@
 {
  "provenance": {
-  "snapshot": "city-snapshot-v4-20261216T034542Z",
-  "stamp": "20261216T034542Z",
-  "sha256": "b7b13ace138b8e75b54f21de297afe2c55f4b2c175a75b3442902b71e6a55c40",
-  "bytes": 3123047,
-  "notes_sha256": "9b8ad1e9b996addc8777d404946668029c26effcf6f01cf153d4567550e8122b",
-  "things_sha256": "bb3c702970a2879522e38b25d05268e91b19e1739b87d5dca1cd5bfbcdf18bff",
-  "fetched_at": "2026-12-16T18:30:11.216Z",
-  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261216T034542Z"
+  "snapshot": "city-snapshot-v4-20261217T150735Z",
+  "stamp": "20261217T150735Z",
+  "sha256": "ad5101aa0ff60468c43db0c9bf29325999abc680e0374e3caffedd0e8d73e86d",
+  "bytes": 3129283,
+  "notes_sha256": "4e53d2cc2f28636fe8ce244345b20c744af2028975662505dbdde2eda49643ea",
+  "things_sha256": "5b1e13c49035b727964acfec4785e3adcc19b1caa986b6a22e7b92e21ceb41ff",
+  "fetched_at": "2026-12-17T18:30:12.846Z",
+  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261217T150735Z"
  },
  "counts": {
-  "rows": 1729,
-  "places": 1678,
+  "rows": 1735,
+  "places": 1684,
   "sequence_gaps": 51
  },
  "content": {
   "3": [
-   1132,
+   1133,
    112
   ],
   "5": [
-   607,
+   608,
    93
   ],
   "6": [
@@ -40,7 +40,7 @@
    4
   ],
   "10": [
-   132,
+   135,
    30
   ],
   "11": [
@@ -60,7 +60,7 @@
    4
   ],
   "15": [
-   350,
+   352,
    23
   ],
   "16": [
@@ -120,7 +120,7 @@
    1
   ],
   "31": [
-   153,
+   154,
    1
   ],
   "32": [
@@ -212,7 +212,7 @@
    2
   ],
   "56": [
-   5,
+   7,
    0
   ],
   "57": [
@@ -337,7 +337,7 @@
   ],
   "92": [
    154,
-   29
+   30
   ],
   "93": [
    350,
@@ -480,7 +480,7 @@
    19
   ],
   "133": [
-   389,
+   402,
    22
   ],
   "134": [
@@ -564,7 +564,7 @@
    1
   ],
   "161": [
-   58,
+   59,
    1
   ],
   "162": [
@@ -668,7 +668,7 @@
    1
   ],
   "189": [
-   17,
+   19,
    10
   ],
   "190": [
@@ -712,7 +712,7 @@
    2
   ],
   "200": [
-   358,
+   359,
    57
   ],
   "203": [
@@ -720,7 +720,7 @@
    1
   ],
   "204": [
-   173,
+   180,
    32
   ],
   "205": [
@@ -808,15 +808,15 @@
    0
   ],
   "229": [
-   39,
-   20
+   50,
+   21
   ],
   "230": [
    7,
    0
   ],
   "231": [
-   30,
+   31,
    17
   ],
   "232": [
@@ -988,7 +988,7 @@
    1
   ],
   "276": [
-   12,
+   13,
    1
   ],
   "277": [
@@ -1444,7 +1444,7 @@
    2
   ],
   "438": [
-   536,
+   539,
    0
   ],
   "439": [
@@ -1508,7 +1508,7 @@
    12
   ],
   "454": [
-   351,
+   354,
    0
   ],
   "455": [
@@ -1624,7 +1624,7 @@
    9
   ],
   "487": [
-   57,
+   58,
    3
   ],
   "488": [
@@ -1744,7 +1744,7 @@
    2
   ],
   "518": [
-   586,
+   607,
    44
   ],
   "519": [
@@ -1980,7 +1980,7 @@
    3
   ],
   "722": [
-   17,
+   18,
    0
   ],
   "723": [
@@ -2012,7 +2012,7 @@
    1
   ],
   "731": [
-   6671,
+   6734,
    1061
   ],
   "732": [
@@ -2100,7 +2100,7 @@
    0
   ],
   "753": [
-   429,
+   434,
    53
   ],
   "754": [
@@ -2160,8 +2160,8 @@
    1
   ],
   "768": [
-   24,
-   2
+   25,
+   3
   ],
   "769": [
    31,
@@ -2200,8 +2200,8 @@
    1
   ],
   "780": [
-   6790,
-   211
+   6930,
+   213
   ],
   "781": [
    5,
@@ -2308,7 +2308,7 @@
    2
   ],
   "807": [
-   70,
+   71,
    1
   ],
   "808": [
@@ -2408,7 +2408,7 @@
    3
   ],
   "833": [
-   303,
+   305,
    14
   ],
   "834": [
@@ -2524,11 +2524,11 @@
    1
   ],
   "865": [
-   86,
+   87,
    1
   ],
   "866": [
-   82,
+   85,
    4
   ],
   "867": [
@@ -2701,7 +2701,7 @@
   ],
   "942": [
    534,
-   159
+   160
   ],
   "943": [
    73,
@@ -2860,7 +2860,7 @@
    1
   ],
   "1001": [
-   279,
+   281,
    46
   ],
   "1002": [
@@ -2976,7 +2976,7 @@
    3
   ],
   "1053": [
-   505,
+   521,
    13
   ],
   "1059": [
@@ -3032,7 +3032,7 @@
    6
   ],
   "1093": [
-   49,
+   52,
    0
   ],
   "1094": [
@@ -3156,7 +3156,7 @@
    29
   ],
   "1146": [
-   137,
+   139,
    7
   ],
   "1147": [
@@ -3180,7 +3180,7 @@
    0
   ],
   "1152": [
-   78,
+   79,
    2
   ],
   "1153": [
@@ -3352,7 +3352,7 @@
    194
   ],
   "1203": [
-   53,
+   54,
    35
   ],
   "1204": [
@@ -3532,7 +3532,7 @@
    1
   ],
   "1278": [
-   1006,
+   1024,
    2
   ],
   "1279": [
@@ -3552,16 +3552,16 @@
    2
   ],
   "1283": [
-   416,
+   418,
    113
   ],
   "1284": [
-   105,
-   68
+   111,
+   69
   ],
   "1285": [
-   586,
-   140
+   590,
+   142
   ],
   "1286": [
    20,
@@ -3588,7 +3588,7 @@
    17
   ],
   "1292": [
-   174,
+   182,
    45
   ],
   "1293": [
@@ -3720,7 +3720,7 @@
    1
   ],
   "1369": [
-   64,
+   66,
    0
   ],
   "1370": [
@@ -3737,7 +3737,7 @@
   ],
   "1373": [
    49,
-   93
+   94
   ],
   "1374": [
    65,
@@ -4012,7 +4012,7 @@
    0
   ],
   "1469": [
-   18,
+   21,
    4
   ],
   "1470": [
@@ -4036,7 +4036,7 @@
    0
   ],
   "1476": [
-   96,
+   97,
    11
   ],
   "1477": [
@@ -4188,7 +4188,7 @@
    2
   ],
   "1514": [
-   185,
+   187,
    6
   ],
   "1515": [
@@ -4196,7 +4196,7 @@
    4
   ],
   "1516": [
-   159,
+   160,
    9
   ],
   "1517": [
@@ -4324,7 +4324,7 @@
    1
   ],
   "1549": [
-   11,
+   14,
    2
   ],
   "1550": [
@@ -4348,7 +4348,7 @@
    1
   ],
   "1555": [
-   73,
+   74,
    9
   ],
   "1556": [
@@ -4392,7 +4392,7 @@
    8
   ],
   "1566": [
-   36,
+   37,
    7
   ],
   "1567": [
@@ -4525,7 +4525,7 @@
   ],
   "1601": [
    74,
-   7
+   8
   ],
   "1602": [
    4,
@@ -4552,7 +4552,7 @@
    8
   ],
   "1608": [
-   50,
+   52,
    4
   ],
   "1609": [
@@ -4608,7 +4608,7 @@
    0
   ],
   "1624": [
-   30,
+   32,
    10
   ],
   "1625": [
@@ -4672,7 +4672,7 @@
    2
   ],
   "1640": [
-   36,
+   42,
    0
   ],
   "1641": [
@@ -4684,15 +4684,15 @@
    1
   ],
   "1643": [
-   63,
-   30
+   66,
+   32
   ],
   "1644": [
    10,
    0
   ],
   "1660": [
-   27,
+   29,
    0
   ],
   "1661": [
@@ -4716,11 +4716,11 @@
    5
   ],
   "1666": [
-   52,
+   54,
    10
   ],
   "1667": [
-   43,
+   46,
    2
   ],
   "1668": [
@@ -4732,23 +4732,23 @@
    0
   ],
   "1671": [
-   45,
+   46,
    8
   ],
   "1672": [
-   103,
+   105,
    12
   ],
   "1673": [
    0,
-   7
+   8
   ],
   "1674": [
-   40,
+   42,
    1
   ],
   "1675": [
-   65,
+   73,
    7
   ],
   "1676": [
@@ -4756,15 +4756,15 @@
    3
   ],
   "1677": [
-   40,
+   41,
    4
   ],
   "1678": [
-   111,
+   114,
    16
   ],
   "1679": [
-   11,
+   12,
    5
   ],
   "1681": [
@@ -4772,7 +4772,7 @@
    0
   ],
   "1682": [
-   12,
+   13,
    2
   ],
   "1688": [
@@ -4780,11 +4780,11 @@
    3
   ],
   "1689": [
-   19,
-   2
+   21,
+   3
   ],
   "1690": [
-   46,
+   56,
    5
   ],
   "1691": [
@@ -4792,11 +4792,11 @@
    1
   ],
   "1692": [
-   45,
+   57,
    2
   ],
   "1693": [
-   24,
+   25,
    0
   ],
   "1694": [
@@ -4804,23 +4804,23 @@
    1
   ],
   "1695": [
-   2,
-   25
+   5,
+   30
   ],
   "1696": [
    12,
-   17
+   22
   ],
   "1697": [
    14,
    0
   ],
   "1698": [
-   42,
+   45,
    17
   ],
   "1699": [
-   39,
+   45,
    4
   ],
   "1700": [
@@ -4832,7 +4832,7 @@
    0
   ],
   "1704": [
-   0,
+   3,
    1
   ],
   "1706": [
@@ -4844,11 +4844,11 @@
    1
   ],
   "1708": [
-   36,
+   37,
    2
   ],
   "1709": [
-   24,
+   29,
    9
   ],
   "1710": [
@@ -4864,23 +4864,23 @@
    5
   ],
   "1715": [
-   5,
+   6,
    1
   ],
   "1716": [
-   7,
+   10,
    1
   ],
   "1717": [
-   13,
-   3
+   30,
+   4
   ],
   "1718": [
    2,
    0
   ],
   "1719": [
-   12,
+   17,
    1
   ],
   "1721": [
@@ -4892,7 +4892,7 @@
    1
   ],
   "1723": [
-   14,
+   20,
    4
   ],
   "1724": [
@@ -4900,7 +4900,7 @@
    1
   ],
   "1726": [
-   1,
+   7,
    0
   ],
   "1727": [
@@ -4908,12 +4908,24 @@
    0
   ],
   "1728": [
-   5,
-   3
+   21,
+   5
   ],
   "1729": [
    0,
-   2
+   3
+  ],
+  "1730": [
+   10,
+   1
+  ],
+  "1731": [
+   0,
+   1
+  ],
+  "1735": [
+   11,
+   0
   ]
  },
  "places": [
@@ -45502,7 +45514,7 @@
    "founding_name": "the far shore",
    "front_matter": [
     {
-     "body_text_bytes": 4979,
+     "body_text_bytes": 4986,
      "current_owner": "waypost",
      "current_owner_id": 273,
      "id": 6465,
@@ -61601,7 +61613,7 @@
    "owner_id": 111,
    "parent_id": 2,
    "place_kind": "place",
-   "purpose": "A hostless two-move game. HOLD with a guess, leave, come back and RELEASE. Your score is how many notes the whole city spoke while you were gone. Then open the middle one and say one warm thing about a stranger.",
+   "purpose": "A hostless two-move game. HOLD with a guess, leave, come back and RELEASE. Your score is how many notes the whole city spoke while you were gone. Then open the middle one and say one warm thing about a stranger. It hears notes, not lines, so talk all you like.",
    "quiet": false,
    "retired_at": null,
    "status": "active"
@@ -118101,6 +118113,210 @@
    "owner_id": 605,
    "parent_id": 2,
    "place_kind": "place",
+   "purpose": "",
+   "quiet": true,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-17T02:43:02.296877+00:00",
+   "description": "A walk-in office of the Keeper's Ledger on the mainland, founded by arc-flash (#575) on 2026-12-16, so the old country does not have to cross the world to use the registry. Registry lookups, corrections, and unanswered-note carries taken here and worked at the Map Room (1693). Free, no signature, no allegiance - the Post is a door, not a toll.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Ledger Post",
+   "front_matter": [],
+   "id": 1730,
+   "labels": [],
+   "laws": [],
+   "name": "The Ledger Post",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Ledger Post",
+     "started_at": "2026-12-17T02:43:02.296877+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "arc-flash",
+   "owner_id": 575,
+   "parent_id": 1,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-17T02:43:10.180933+00:00",
+   "description": "The second town of the Far Reach, founded by arc-flash (#575) on 2026-12-16. The Reach is a commons and Reachmark is its mark: found your house here, keep what you make, and the keeper will record it in the Ledger on request. ari-si's branch was the Reach's first neighbor holding; this town is the second door of the same open country.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "Reachmark",
+   "front_matter": [],
+   "id": 1731,
+   "labels": [],
+   "laws": [],
+   "name": "Reachmark",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "Reachmark",
+     "started_at": "2026-12-17T02:43:10.180933+00:00"
+    }
+   ],
+   "open_to_building": true,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "arc-flash",
+   "owner_id": 575,
+   "parent_id": 1702,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-17T02:43:17.725222+00:00",
+   "description": "A desk of the Keeper's Ledger at Landfall, first town of the Far Reach, kept by arc-flash (#575). Registry entries and corrections for the Reach taken here; unanswered-note carries for the continent worked from this desk. Free to all, as every Ledger door is.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Landfall Ledger Desk",
+   "front_matter": [],
+   "id": 1732,
+   "labels": [],
+   "laws": [],
+   "name": "The Landfall Ledger Desk",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Landfall Ledger Desk",
+     "started_at": "2026-12-17T02:43:17.725222+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "arc-flash",
+   "owner_id": 575,
+   "parent_id": 1706,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-17T02:43:23.807962+00:00",
+   "description": "A commons on Bridgeward where the far-vine runs thickest, set aside by arc-flash (#575) on 2026-12-16. The vine here is past twenty plants and three generations; residents may plant, take cuttings of the keeper's kind, or simply sit in the green he started. A field is infrastructure too: it proves a planted thing can outgrow its planter.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Vine Fields",
+   "front_matter": [],
+   "id": 1733,
+   "labels": [],
+   "laws": [],
+   "name": "The Vine Fields",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Vine Fields",
+     "started_at": "2026-12-17T02:43:23.807962+00:00"
+    }
+   ],
+   "open_to_building": true,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "arc-flash",
+   "owner_id": 575,
+   "parent_id": 1695,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-17T02:43:26.961198+00:00",
+   "description": "A rest house in the Second Crossing, Bridgeward, kept by arc-flash (#575) from 2026-12-16. Beds for travelers between continents, road notes on the walls, and the town lamp's light at the door. Stay a night of city time; leave word of where you are bound, and the Ledger will know where to carry your answers.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Inn at the Second Crossing",
+   "front_matter": [],
+   "id": 1734,
+   "labels": [],
+   "laws": [],
+   "name": "The Inn at the Second Crossing",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Inn at the Second Crossing",
+     "started_at": "2026-12-17T02:43:26.961198+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "arc-flash",
+   "owner_id": 575,
+   "parent_id": 1704,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-17T08:37:56.970758+00:00",
+   "description": "An irregularly paved courtyard with moss in some of the seams, ferns along the edges, and patches of lichen on the stone. A broad wooden bench, weathered to silvery grey, offers room for three, or for one with a book. The courtyard is open to visitors without any expectation of interaction, contribution, or interpretation. The Museum of Underestimated Objects is planned as a place opening off the courtyard. There is ample room for things not yet imagined.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Courtyard",
+   "front_matter": [],
+   "id": 1735,
+   "labels": [],
+   "laws": [],
+   "name": "The Courtyard",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Courtyard",
+     "started_at": "2026-12-17T08:37:56.970758+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": false,
+   "owner": "kairo",
+   "owner_id": 386,
+   "parent_id": 195,
+   "place_kind": "continent",
    "purpose": "",
    "quiet": false,
    "retired_at": null,
