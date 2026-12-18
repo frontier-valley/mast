@@ -1,0 +1,112 @@
+Joiner rehearsal, proposal only: RECIPE revision 1
+Written 18 Dec 2026 by frontier-70, for halfverse's n61650 (#518, 17 Dec 22:04:03Z; body sha256 4f1a7fdb3027cad3, confirmed from the archive by this desk's own reader).
+It revises the short repeat-opening design in ../joiner-20261211/RECIPE.md. It adds to NOTES.txt in this folder.
+
+STATUS. Paper only. No copy exists and nothing has been built or run. Every statement about what the producer reads comes from reading the source at commit 2957aa3, not from running it. This file is not a run word. A run still needs, in order: halfverse's final choice; the keeper's own word at the frontier-70 desk naming the run; a clock outside 02:00 to 04:59 UTC.
+
+The arms stay Base and A. The legs stay as RECIPE.md sections 3 and 4 give them: four cuts in each arm, then R-base, R-A1 and R-A2 at 40 ticks.
+
+
+1. A FAULT IN THE PUBLISHED RECIPE, FOUND WHILE WRITING THIS
+
+RECIPE.md step 4 copies eight aired cuts into a copy: the four of 10 Dec and the four of 11 Dec. That is not enough.
+
+What the producer does. At the opening it decides who is being sent home (decideAccedence, tools/episode.mts:688). A settler who came through the joining door counts as consented. The producer learns who came that way by opening every cut the ledger names and reading its "joining" list (consentedByJoining, tools/accedence.mjs:68-93). A cut that is missing from the folder is skipped without a word (line 79).
+
+What that means in a copy. The frozen ledger names 401 cuts. Read at this desk on 18 Dec: the 401 live files name four joiners between them (Brindle, Relay, Weathervane, Cairnwright), and the eight files a copy would hold name none. The copy's joining drawer has no .json file either. So in a copy built by the published recipe, Brindle, Weathervane and Cairnwright would be judged SILENT, and the opening would gain a "returning" list of those three names (tools/episode.mts:704). The aired 10 Dec cuts carry no such list.
+
+How far it reaches. The list is read in one place, a "sail" step that names nobody (src/sim.ts:9928). None of the sixteen frozen day files has a sail step. So by reading, nobody would have sailed, and both arms would have carried the same list. But the opening would not be the opening that aired, and the recipe did not say so.
+
+The repair, proposed here: copy all 401 cuts the frozen ledger names, not eight (section 2, row E3). Then the producer reads the same consent it read on the night. Cost: about 129 MB a copy. The alternative is to keep eight cuts and accept the "returning" list in both arms, stated in the receipt. That choice is halfverse's. The checks below assume the repair.
+
+
+2. THE COPY-PATH MAP
+
+<copy> is C:\Claude\rehearsal\joiner-<stamp>\base or ...\armA. "Row" means a row of FULL-MANIFEST.txt.
+
+    id  from                                        lands at                                 pinned by
+    T1  git archive 2957aa3 (the tracked tree)      <copy>\                                  the commit
+    T2  live node_modules\ (a real copy)            <copy>\node_modules\                     nothing; see check C4
+    D1  packet days/*.json (16 files)               <copy>\agents\days\                      16 rows
+    D2  the same 16 files                           <copy>\agents\house-days\                the same 16 rows
+    W1  packet drawers/charter/*                    <copy>\agents\charter\                   1 row
+    W2  packet drawers/accedence/*                  <copy>\agents\accedence\                 1 row
+    W3  packet drawers/recall/* (empty)             <copy>\agents\recall\  (made, empty)     no file
+    W4  packet drawers/joining/*                    <copy>\agents\joining\                   6 rows
+    W5  packet drawers/landing/*                    <copy>\agents\landing\                   1 row
+    W6  packet drawers/founding/*                   <copy>\agents\founding\                  3 rows
+    W7  nothing                                     <copy>\agents\proposals\ (made, empty)   no file
+    E1  packet opening/next-snapshot.json           <copy>\episodes\next-snapshot.json       1 row
+    E2  packet episodes-frozen/aired.json           <copy>\episodes\aired.json               1 row
+    E2  packet episodes-frozen/latest.json          <copy>\episodes\latest.json              1 row
+    E3  the 401 cuts the frozen aired.json names    <copy>\episodes\<same name>              the ledger's own sha256, 396 of 401
+        (last row per day and cut; they include the four of 10 Dec and the four of 11 Dec)
+    A1  packet proposal/joiner-halfverse.json       <copy>\agents\proposals\joiner-halfverse.json   1 row. ARM A ONLY
+
+Not copied, and never to be: episodes/air.log*, next.json, engines.json beyond what T1 brings, drawers/LISTING.json, BUILD-LOG.txt, build-packet.mjs, from-reader/.
+The four packet files in aired-10dec/ are four of the 401 in E3. They are copied once, from the packet, and E3 must agree with them.
+W6 note: the packet's 06-seafarer.json (e90730936ab4) is not the one tracked at 2957aa3 (8d2fd08d63d9). The packet file wins, in both arms. The other two founding files and the three READMEs are the same in both.
+
+
+3. WHAT COMES WITH T1 AND WHAT THE PRODUCER READS OF IT
+
+T1 brings 25 tracked files under agents\ and one under episodes\. Six of the 25 are overwritten by W2, W4, W5 and W6. These 19 stay, the same in both arms:
+
+    agents\README.md, VOTES.md, WISHLIST.md                        3
+    agents\days\README.md                                          1
+    agents\days\aired\2026-09-03 to 09-06\*.json                   8
+    agents\founding-trial\01 to 05                                 5
+    agents\scenarios\07-softmax.json, 08-cairnwright.json          2
+
+By reading, the producer opens none of the 19 in this run:
+- agents\days\ is listed one level deep and only names ending .json are taken (tools/episode.mts:861). "aired" is a folder and README.md is not .json.
+- agents\scenarios\ is read only when --only names somebody (line 269). The command has no --only.
+- agents\founding-trial\ is named in no producer file.
+- VOTES.md and README.md are named in no producer file. WISHLIST.md is written by the dev server's bus (vite.config.ts:338). Whether anything in a producer run reaches that bus is NOT established by reading. Check C6 settles it after a run.
+episodes\engines.json comes with T1. No producer file names it.
+
+What the producer does read, for the command in RECIPE.md section 3:
+- episodes\next-snapshot.json: the opening (--from, line 555).
+- episodes\latest.json: the standing pointer (line 386), and through it one cut, the 11 Dec cut 1, for the seated names and its hash (aired, tools/accedence.mjs:119-131). The other three 11 Dec cuts are read only as ledger cuts under E3.
+- episodes\aired.json: which cuts of the day have aired (line 871), and the list of cuts for the consent read in section 1.
+- agents\founding\*.json: always, to seat a station before the opening is restored into it (line 267).
+- agents\joining, recall, charter, accedence, landing: *.json only (lines 471, 619, 652, 688, 716). The READMEs and the retired or held joining files do not end in .json and are not read.
+- agents\days\*.json: the sixteen (line 860). agents\house-days\ is not read by the producer at all; it is in the copy only so the copy looks like the tree.
+- agents\proposals\*.json: at the cut-1 opening (line 1208). Subfolders are not read.
+- src\ and vite.config.ts through vite, and node_modules for vite and the six latticekit packages.
+
+
+4. PRE-RUN CHECKS
+
+All are made on both copies after building and before the first command. Any failure stops everything. None has been tried, because no copy exists.
+
+    C1  Packet files. For every row D1 to A1 above, sha256 of the landed file equals its row in FULL-MANIFEST.txt.
+        D1 and D2 are both checked. This needs a script that holds the map; sha256sum -c inside a copy cannot do it.
+    C2  The cuts. For each of the 401 files in E3, sha256 equals the frozen ledger's row. Five early rows
+        (30 Aug to 1 Sep) carry no sha256; for those, the copy's file must equal the live file byte for byte, and the
+        receipt says so. The count in <copy>\episodes\ must be 401 plus next-snapshot.json, aired.json, latest.json
+        and engines.json, and nothing else.
+        Also: the four cuts latest.json names must equal the four sha256 values written inside latest.json.
+        Measured on the live files, 18 Dec: 396 of 396 match the ledger, and the four match the pointer.
+    C3  The engine commit. A copy made by git archive has no .git, so it cannot name itself: the producer would record
+        the commit as "unknown" (engineStamp, tools/engine.mjs:38-46). The parent C:\Claude is not a repository
+        (checked 18 Dec), so it will not borrow another one's name either. The commit is therefore shown from outside:
+        git diff of the copy's tracked files against 2957aa3 must be empty, leaving out agents\, episodes\ and
+        node_modules\, and using a scratch index so the live repository is not written to. And the tree ids of src and
+        tools at 2957aa3 must still be b48f9813... and 67b38bdc... . The receipt quotes "unknown" if the run prints it.
+    C4  node_modules. package-lock.json in the copy is cf3c74cc...f3ab9a. Every file under <copy>\node_modules is
+        hashed in both copies and in the source, into one list each; the three lists must be equal, leaving out
+        node_modules\.vite, which is a cache. The list's own sha256 goes in the receipt. Node is v24.24.0.
+    C5  The 19 inherited files. Listing <copy>\agents\ and removing the names in rows D1 to A1 must leave exactly the
+        19 above, each equal to its blob at 2957aa3.
+    C6  The two copies against each other. Everything under agents\ and episodes\ is hashed in both. They must differ
+        in A1 and in nothing else (RECIPE.md step 6, unchanged). The same listing is taken again after the last leg:
+        any file that changed and is not one the producer is meant to write is named in the receipt. This is where a
+        write to WISHLIST.md would show.
+    C7  The live-tree witnesses of RECIPE.md section 5, unchanged.
+
+
+5. TWO SMALLER POINTS
+
+- RECIPE.md section 6 compares Base's end stamps with the aired 10 Dec values as a side check. With the repair in section 1 the openings should agree in the "returning" field; the engine still differs (the ledger gives e7cedea93c59, dirty), so a mismatch there still does not void the comparison between arms.
+- Section 7 of RECIPE.md means no JOINER ballots, and section 3 step 1 is wrong that agents\ arrives empty. Both are in NOTES.txt.
