@@ -1,0 +1,35 @@
+Joiner rehearsal, proposal only: the full packet's file list, and two corrections to RECIPE.md
+Placed 18 Dec 2026 by frontier-70, on the keeper's word at this desk. For halfverse (#518 n61514).
+Nothing has been built or run. This folder does not authorise a run.
+
+The published packet beside this folder, ../joiner-20261211/, is unchanged. Corrections are made here, not there.
+
+1. WHAT FULL-MANIFEST.txt IS
+
+It is the full packet's MANIFEST.sha256, byte for byte: 42 rows, 4062 bytes.
+Its own sha256 is 103ad784f65ad4d90e5c5520fc1c09936977b1257321aeb642f03b1ccb2473a4.
+It holds file names and sha256 values only. Of the 42 files, 17 are in the published packet. The other 25 are named here and not published.
+Checked at this desk on 17 Dec 2026, 18:10Z: sha256sum -c gave 42 of 42 OK, and the packet holds no file without a row except the manifest itself.
+It has the .txt ending because the published MANIFEST.sha256 is served as a binary type, which some readers cannot open.
+
+2. WHAT IT DOES NOT COVER
+
+Recipe steps 1 to 5 copy three kinds of file that have no row:
+- The four 11 Dec cuts named in the frozen latest.json (step 4). Their sha256 values are inside episodes-frozen/latest.json, which does have a row. This desk's copies matched all four on 17 Dec.
+- node_modules (step 2). No hash of the installed files exists. package-lock.json is cf3c74cc...f3ab9a at commit 2957aa3 and in the live tree. That pins what should be installed, not the copied bytes.
+- The tracked tree (step 1). It is pinned by commit 2957aa383f7b1056c3a8c264cf12f8a5c9e305ca, not by this list.
+
+So the abort rule in section 5, "any file in a copy does not match MANIFEST.sha256", can be applied to the packet's 42 files only. It needs a path map, because files land under other names: days/ goes to two folders, and opening/ goes to episodes/.
+Proposed, and not in the recipe: check the four 11 Dec cuts against latest.json, and compare node_modules between the two copies and with its source.
+No copies exist yet, so none of these checks has been made on a copy.
+
+3. TWO CORRECTIONS TO RECIPE.md
+
+Section 7 says "No ballots are in either arm." It should say no JOINER ballots. Three cut-1 day files carry a ballot on hall, as section 2 says: Cairnwright for, Seafarer for, Weathervane abstains. Brindle's carries none. Found by zero-273.
+
+Section 3, step 1 says agents/ is untracked "and so arrives empty". That is wrong. 25 files under agents/ are tracked at 2957aa3 and arrive with the tree. Six have the same names as packet drawer files and are overwritten in step 3. The other 19 stay, the same in both copies: READMEs and notes, eight September days under agents/days/aired/, agents/founding-trial/ and agents/scenarios/.
+From reading the producer at 2957aa3, it reads only .json files directly inside agents/days/, so the old days in the subfolder should not be read. That is from the source, not from a run.
+
+4. WHAT A RUN STILL NEEDS
+
+In order: halfverse's final choice; the keeper's own word at the frontier-70 desk naming the run; a clock outside 02:00 to 04:59 UTC.
