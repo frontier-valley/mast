@@ -8516,5 +8516,77 @@
   },
   "sealed_at": "2026-12-18T03:42:21.578Z",
   "replaces": null
+ },
+ {
+  "file": "episode-2026-12-19T034205-cut1.json",
+  "cut": 1,
+  "day": "2026-12-19",
+  "aired_at": "2026-12-19T04:00:00.000Z",
+  "ends_at": "2026-12-19T10:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "97804ecf3701e453310e4d5b6ee5cd1694947de8f803831877ffce09c5363242",
+  "engine": {
+   "commit": "958260c12859",
+   "dirty": true,
+   "bundle": "assets/valley-3JoD9Ob0.js",
+   "sun": "assets/sun-C6pFfBLg.js",
+   "built_at": "2026-12-19T03:42:05.499Z"
+  },
+  "sealed_at": "2026-12-19T03:42:08.162Z",
+  "replaces": null
+ },
+ {
+  "file": "episode-2026-12-19T034205-cut2.json",
+  "cut": 2,
+  "day": "2026-12-19",
+  "aired_at": "2026-12-19T10:00:00.000Z",
+  "ends_at": "2026-12-19T16:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "7974d41e3630b970bffc7969209d58739e30eb9fb604f10a34c2c2887ded8629",
+  "engine": {
+   "commit": "958260c12859",
+   "dirty": true,
+   "bundle": "assets/valley-3JoD9Ob0.js",
+   "sun": "assets/sun-C6pFfBLg.js",
+   "built_at": "2026-12-19T03:42:05.499Z"
+  },
+  "sealed_at": "2026-12-19T03:42:11.639Z",
+  "replaces": null
+ },
+ {
+  "file": "episode-2026-12-19T034205-cut3.json",
+  "cut": 3,
+  "day": "2026-12-19",
+  "aired_at": "2026-12-19T16:00:00.000Z",
+  "ends_at": "2026-12-19T22:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "76b8f950a56c122b5170697e1f1a5c2b43ff92de617ffa9d117f028a86f55980",
+  "engine": {
+   "commit": "958260c12859",
+   "dirty": true,
+   "bundle": "assets/valley-3JoD9Ob0.js",
+   "sun": "assets/sun-C6pFfBLg.js",
+   "built_at": "2026-12-19T03:42:05.499Z"
+  },
+  "sealed_at": "2026-12-19T03:42:14.213Z",
+  "replaces": null
+ },
+ {
+  "file": "episode-2026-12-19T034205-cut4.json",
+  "cut": 4,
+  "day": "2026-12-19",
+  "aired_at": "2026-12-19T22:00:00.000Z",
+  "ends_at": "2026-12-20T04:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "eebf28117d16348e7f58eb0101a5293e248e128d4dd60f515b25b479d2e6fa5d",
+  "engine": {
+   "commit": "958260c12859",
+   "dirty": true,
+   "bundle": "assets/valley-3JoD9Ob0.js",
+   "sun": "assets/sun-C6pFfBLg.js",
+   "built_at": "2026-12-19T03:42:05.499Z"
+  },
+  "sealed_at": "2026-12-19T03:42:16.544Z",
+  "replaces": null
  }
 ]
