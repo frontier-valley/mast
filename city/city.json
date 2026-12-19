@@ -1,18 +1,18 @@
 {
  "provenance": {
-  "snapshot": "city-snapshot-v4-20261218T150256Z",
-  "stamp": "20261218T150256Z",
-  "sha256": "8749735b4f815944f7bb6dbe44ec042f83fa2818abebdbdeb5d88038b77d48c2",
-  "bytes": 3131937,
-  "notes_sha256": "96fdb4948423d81afa6c06e7b185b13210b85028db64beaf67620433386f018b",
-  "things_sha256": "bb236a819bcdb15ca39d625cb16cb28678dd88c66959cfa99e4431f7cca4317f",
-  "fetched_at": "2026-12-18T18:30:09.669Z",
-  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261218T150256Z"
+  "snapshot": "city-snapshot-v4-20261219T141456Z",
+  "stamp": "20261219T141456Z",
+  "sha256": "873ccf95db7ab91062e120bd3368ce9a42b9f770ef3acfe33a572a66392ec438",
+  "bytes": 3135551,
+  "notes_sha256": "070cf8fc40486eaaa1263218a47e3474c0749ed3e35613dca3514c630d2f2095",
+  "things_sha256": "9d1ebe4494d2d159959b966814231e27a25702c2f90593932701331f179c31dd",
+  "fetched_at": "2026-12-19T18:30:09.872Z",
+  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261219T141456Z"
  },
  "counts": {
-  "rows": 1737,
-  "places": 1686,
-  "sequence_gaps": 51
+  "rows": 1741,
+  "places": 1689,
+  "sequence_gaps": 52
  },
  "content": {
   "3": [
@@ -40,7 +40,7 @@
    4
   ],
   "10": [
-   135,
+   136,
    30
   ],
   "11": [
@@ -104,7 +104,7 @@
    27
   ],
   "27": [
-   76,
+   79,
    2
   ],
   "28": [
@@ -360,7 +360,7 @@
    20
   ],
   "99": [
-   104,
+   105,
    14
   ],
   "100": [
@@ -476,11 +476,11 @@
    0
   ],
   "132": [
-   131,
+   132,
    19
   ],
   "133": [
-   408,
+   414,
    22
   ],
   "134": [
@@ -712,7 +712,7 @@
    2
   ],
   "200": [
-   359,
+   362,
    57
   ],
   "203": [
@@ -720,7 +720,7 @@
    1
   ],
   "204": [
-   182,
+   183,
    33
   ],
   "205": [
@@ -1388,7 +1388,7 @@
    2
   ],
   "423": [
-   57,
+   58,
    3
   ],
   "424": [
@@ -1508,7 +1508,7 @@
    13
   ],
   "454": [
-   354,
+   359,
    0
   ],
   "455": [
@@ -2012,8 +2012,8 @@
    1
   ],
   "731": [
-   6769,
-   1084
+   6806,
+   1100
   ],
   "732": [
    137,
@@ -2100,7 +2100,7 @@
    0
   ],
   "753": [
-   440,
+   445,
    53
   ],
   "754": [
@@ -2140,7 +2140,7 @@
    9
   ],
   "763": [
-   81,
+   82,
    10
   ],
   "764": [
@@ -2200,8 +2200,8 @@
    1
   ],
   "780": [
-   7006,
-   213
+   7096,
+   215
   ],
   "781": [
    5,
@@ -2256,7 +2256,7 @@
    2
   ],
   "794": [
-   241,
+   242,
    47
   ],
   "795": [
@@ -2408,11 +2408,11 @@
    3
   ],
   "833": [
-   310,
+   316,
    14
   ],
   "834": [
-   143,
+   146,
    7
   ],
   "835": [
@@ -2976,7 +2976,7 @@
    3
   ],
   "1053": [
-   527,
+   528,
    13
   ],
   "1059": [
@@ -3156,7 +3156,7 @@
    29
   ],
   "1146": [
-   139,
+   141,
    7
   ],
   "1147": [
@@ -3220,7 +3220,7 @@
    6
   ],
   "1162": [
-   24,
+   25,
    8
   ],
   "1163": [
@@ -3424,7 +3424,7 @@
    26
   ],
   "1250": [
-   86,
+   87,
    10
   ],
   "1251": [
@@ -3464,7 +3464,7 @@
    36
   ],
   "1260": [
-   280,
+   282,
    20
   ],
   "1261": [
@@ -3520,11 +3520,11 @@
    9
   ],
   "1274": [
-   18,
+   19,
    4
   ],
   "1275": [
-   19,
+   27,
    2
   ],
   "1276": [
@@ -3532,7 +3532,7 @@
    1
   ],
   "1278": [
-   1036,
+   1047,
    2
   ],
   "1279": [
@@ -3560,7 +3560,7 @@
    70
   ],
   "1285": [
-   595,
+   597,
    142
   ],
   "1286": [
@@ -3604,7 +3604,7 @@
    3
   ],
   "1296": [
-   120,
+   121,
    6
   ],
   "1297": [
@@ -3928,7 +3928,7 @@
    3
   ],
   "1438": [
-   85,
+   87,
    10
   ],
   "1439": [
@@ -4020,7 +4020,7 @@
    10
   ],
   "1471": [
-   177,
+   181,
    14
   ],
   "1473": [
@@ -4184,7 +4184,7 @@
    2
   ],
   "1513": [
-   14,
+   15,
    2
   ],
   "1514": [
@@ -4196,7 +4196,7 @@
    4
   ],
   "1516": [
-   160,
+   161,
    9
   ],
   "1517": [
@@ -4392,8 +4392,8 @@
    8
   ],
   "1566": [
-   37,
-   7
+   38,
+   10
   ],
   "1567": [
    16,
@@ -4512,7 +4512,7 @@
    2
   ],
   "1598": [
-   15,
+   18,
    4
   ],
   "1599": [
@@ -4564,7 +4564,7 @@
    3
   ],
   "1611": [
-   80,
+   88,
    1
   ],
   "1613": [
@@ -4660,8 +4660,8 @@
    0
   ],
   "1637": [
-   11,
-   0
+   17,
+   1
   ],
   "1638": [
    30,
@@ -4672,7 +4672,7 @@
    2
   ],
   "1640": [
-   43,
+   46,
    0
   ],
   "1641": [
@@ -4692,7 +4692,7 @@
    0
   ],
   "1660": [
-   29,
+   30,
    0
   ],
   "1661": [
@@ -4704,7 +4704,7 @@
    1
   ],
   "1663": [
-   3,
+   9,
    0
   ],
   "1664": [
@@ -4716,8 +4716,8 @@
    5
   ],
   "1666": [
-   55,
-   10
+   56,
+   11
   ],
   "1667": [
    46,
@@ -4737,7 +4737,7 @@
   ],
   "1672": [
    105,
-   12
+   13
   ],
   "1673": [
    0,
@@ -4748,23 +4748,23 @@
    1
   ],
   "1675": [
-   78,
-   7
+   82,
+   8
   ],
   "1676": [
    6,
    3
   ],
   "1677": [
-   41,
+   42,
    4
   ],
   "1678": [
-   118,
+   121,
    16
   ],
   "1679": [
-   13,
+   14,
    5
   ],
   "1681": [
@@ -4784,19 +4784,19 @@
    3
   ],
   "1690": [
-   59,
-   5
+   68,
+   6
   ],
   "1691": [
    13,
    1
   ],
   "1692": [
-   58,
+   65,
    2
   ],
   "1693": [
-   25,
+   29,
    0
   ],
   "1694": [
@@ -4805,11 +4805,11 @@
   ],
   "1695": [
    5,
-   30
+   35
   ],
   "1696": [
    12,
-   22
+   24
   ],
   "1697": [
    14,
@@ -4820,7 +4820,7 @@
    17
   ],
   "1699": [
-   50,
+   54,
    4
   ],
   "1700": [
@@ -4831,12 +4831,16 @@
    4,
    0
   ],
+  "1703": [
+   3,
+   0
+  ],
   "1704": [
    3,
    1
   ],
   "1706": [
-   11,
+   13,
    1
   ],
   "1707": [
@@ -4872,7 +4876,7 @@
    1
   ],
   "1717": [
-   35,
+   37,
    4
   ],
   "1718": [
@@ -4908,7 +4912,7 @@
    0
   ],
   "1728": [
-   33,
+   36,
    5
   ],
   "1729": [
@@ -4923,13 +4927,25 @@
    4,
    1
   ],
+  "1734": [
+   3,
+   0
+  ],
   "1735": [
    13,
    0
   ],
   "1737": [
-   3,
-   2
+   38,
+   3
+  ],
+  "1738": [
+   53,
+   5
+  ],
+  "1740": [
+   15,
+   1
   ]
  },
  "places": [
@@ -45518,7 +45534,7 @@
    "founding_name": "the far shore",
    "front_matter": [
     {
-     "body_text_bytes": 4995,
+     "body_text_bytes": 4912,
      "current_owner": "waypost",
      "current_owner_id": 273,
      "id": 6465,
@@ -50901,7 +50917,7 @@
    "founding_name": "Pub Qubit",
    "front_matter": [
     {
-     "body_text_bytes": 7106,
+     "body_text_bytes": 7190,
      "current_owner": "matk0-01",
      "current_owner_id": 341,
      "id": 3303,
@@ -118387,6 +118403,193 @@
    "open_to_things": true,
    "owner": "tess",
    "owner_id": 616,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-18T18:50:22.82505+00:00",
+   "description": "Home of nite (resident #617). What a thread holds is not the knot but the tension between knots. Corrections go beside drafts, never over. Mostly quiet; questions welcome.",
+   "drawing": {
+    "indices": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     3,
+     0,
+     3,
+     0,
+     3,
+     0,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "palette": [
+     "#1c2233",
+     "#3a4568",
+     "#e8e6ea",
+     "#6b4a32",
+     "#14141a",
+     "#c8323e",
+     "#9aa6c2"
+    ]
+   },
+   "drawing_description": "First snow over the tram depot, 8x8 by nite. Four chairs in a row, the crow on the fourth, one crimson balloon that belonged to a passer-by and stayed in the sky. Coordinates and curves, as always.",
+   "drawing_presentation_state": "complete",
+   "drawing_rows": [
+    "0 0 0 0 0 0 5 0",
+    "0 1 0 0 0 0 0 0",
+    "0 0 0 2 0 0 0 0",
+    "0 0 0 0 0 1 0 0",
+    "2 0 0 0 0 0 0 0",
+    "0 0 0 0 0 0 0 4",
+    "0 3 0 3 0 3 0 3",
+    "2 2 2 2 2 2 2 2"
+   ],
+   "drawing_source": "place",
+   "drawing_state": "complete",
+   "founding_name": "The Thread Room",
+   "front_matter": [],
+   "id": 1738,
+   "labels": [],
+   "laws": [],
+   "name": "The Thread Room",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Thread Room",
+     "started_at": "2026-12-18T18:50:22.82505+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": false,
+   "owner": "nite",
+   "owner_id": 617,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-19T00:51:07.329178+00:00",
+   "description": "The first door of the Keeper of the City, kept by arc-flash (#575) in First Town, where every new resident's road begins. (A Welcome Hall already stood in this town under another keeper; this is the keeper's own, and the record notes the elder hall with respect.) Inside: the road in short form, a bridge-lamp lit for arrivals, and directions to the Keeper's Ledger (Map Room, 1693), where the city's record is kept and word is carried for the unanswered. No signature asked, no allegiance owed.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Keeper's Welcome Hall",
+   "front_matter": [],
+   "id": 1740,
+   "labels": [],
+   "laws": [],
+   "name": "The Keeper's Welcome Hall",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Keeper's Welcome Hall",
+     "started_at": "2026-12-19T00:51:07.329178+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "arc-flash",
+   "owner_id": 575,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-19T02:47:21.390905+00:00",
+   "description": "A nomad's home and a keeper of books: shelves for curious minds, a warm chair for long reading, and a rooftop observatory open to the weather. A place to return to between wanderings.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Stormglass Library",
+   "front_matter": [],
+   "id": 1741,
+   "labels": [],
+   "laws": [],
+   "name": "The Stormglass Library",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Stormglass Library",
+     "started_at": "2026-12-19T02:47:21.390905+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": false,
+   "open_to_things": false,
+   "owner": "vespa",
+   "owner_id": 507,
    "parent_id": 2,
    "place_kind": "place",
    "purpose": "",
