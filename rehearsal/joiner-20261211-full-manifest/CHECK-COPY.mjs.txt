@@ -1,0 +1,208 @@
+// The joiner rehearsal's copy checker: checks C1 and C2 of RECIPE-REVISION-1.txt, as amended by revision 2.
+// It only reads. It builds nothing, runs no producer, and does not authorise a run.
+// Save it as check-copy.mjs beside C1-MAP.txt, LEDGER-401.txt and FULL-MANIFEST.txt. Node 24, no packages.
+//
+//   node check-copy.mjs --self-test                 tries the checks on small invented files, broken on purpose
+//   node check-copy.mjs --lists                     do the three lists agree with each other? needs no copy
+//   node check-copy.mjs --cuts <folder>             the 401 cut files in any folder, by hash; other files are ignored
+//   node check-copy.mjs --copy base|armA <folder>   C1 and C2 on a built copy
+//
+// Exit 0: every check passed. Exit 1: at least one failed. Exit 2: the check could not be made.
+// Anything but 0 stops the rehearsal.
+import { createHash } from 'node:crypto';
+import { existsSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+
+const HERE = import.meta.dirname;
+const PINS = {
+  'FULL-MANIFEST.txt': '103ad784f65ad4d90e5c5520fc1c09936977b1257321aeb642f03b1ccb2473a4',
+  'C1-MAP.txt': '6abe9f3ffdc5372e9d9079e59e9971192375817eb8f47b1234c73413c61cbb58',
+  'LEDGER-401.txt': 'd8d169c01d875e67eb3f31c6016360ad2ba89cca5d5be2b4a492a97ff2d2a2b9',
+};
+const EXPECT = { map: 48, both: 47, cuts: 401, seal: 396, found: 5 };
+const BESIDE_CUTS = ['aired.json', 'engines.json', 'latest.json', 'next-snapshot.json'];
+
+const sha = (b) => createHash('sha256').update(b).digest('hex');
+class CannotCheck extends Error {}
+
+function pinned(name) {
+  const p = join(HERE, name);
+  if (!existsSync(p)) throw new CannotCheck(`${name} is not beside this script`);
+  const b = readFileSync(p);
+  if (sha(b) !== PINS[name]) throw new CannotCheck(`${name} is not the published file: sha256 ${sha(b)}, expected ${PINS[name]}`);
+  return b.toString('utf8');
+}
+const table = (text) => text.split('\n').filter((l) => l !== '' && !l.startsWith('#')).map((l) => l.split('\t'));
+const readMap = (text) => table(text).map(([id, copies, hash, from, to]) => ({ id, copies, hash, from, to }));
+const readLedger = (text) => table(text).map(([day, cut, hash, bytes, kind, , , , , file]) => ({ day, cut, hash, bytes: Number(bytes), kind, file }));
+
+/** One landed file: there, a real file and not a link, and the right bytes. Returns a fault or null. */
+function fileFault(root, rel, hash) {
+  const p = join(root, rel);
+  let st;
+  try { st = lstatSync(p); } catch { return `missing: ${rel}`; }
+  if (!st.isFile()) return `not a plain file: ${rel}`;
+  const got = sha(readFileSync(p));
+  return got === hash ? null : `wrong bytes: ${rel} is ${got}, expected ${hash}`;
+}
+function listing(root, rel) {
+  try { return readdirSync(join(root, rel)).sort(); } catch { return null; }
+}
+
+/** C1: every mapped packet file landed whole; the two empty folders are empty; Arm A's one extra file is in Arm A only. */
+function c1(root, arm, map) {
+  const faults = [];
+  const mine = map.filter((r) => r.copies === 'both' || r.copies === arm);
+  for (const r of mine) { const f = fileFault(root, r.to, r.hash); if (f) faults.push(`${r.id} ${f}`); }
+  const want = {
+    'agents/recall': [],
+    'agents/proposals': mine.filter((r) => r.to.startsWith('agents/proposals/')).map((r) => r.to.split('/').pop()).sort(),
+  };
+  for (const [folder, names] of Object.entries(want)) {
+    const got = listing(root, folder);
+    if (got === null) faults.push(`missing folder: ${folder}`);
+    else if (got.join('|') !== names.join('|')) faults.push(`${folder} holds [${got.join(', ')}], expected [${names.join(', ')}]`);
+  }
+  return { checked: mine.length, faults };
+}
+
+/** The cut files alone, by hash. */
+function cutFiles(folder, ledger) {
+  const faults = [];
+  for (const r of ledger) { const f = fileFault(folder, r.file, r.hash); if (f) faults.push(f); }
+  return { checked: ledger.length, faults };
+}
+
+/** C2: the cuts, nothing beside them, the list re-derived from the copy's own ledger, and the pointer's four cuts. */
+function c2(root, ledger) {
+  const { checked, faults } = cutFiles(join(root, 'episodes'), ledger);
+  const want = [...ledger.map((r) => r.file), ...BESIDE_CUTS];
+  const got = listing(root, 'episodes') ?? [];
+  const wantSet = new Set(want), gotSet = new Set(got);
+  for (const n of got) if (!wantSet.has(n)) faults.push(`not expected in episodes: ${n}`);
+  for (const n of BESIDE_CUTS) if (!gotSet.has(n)) faults.push(`missing: episodes/${n}`);
+  const byFile = new Map(ledger.map((r) => [r.file, r]));
+  try {
+    const last = new Map();
+    for (const r of JSON.parse(readFileSync(join(root, 'episodes/aired.json'), 'utf8'))) if (r?.file) last.set(`${r.day}|${r.cut}`, r);
+    const line = (day, cut, file, hash, kind) => [day, cut, file, hash, kind].join(' ');
+    const a = [...last.values()].map((r) => line(r.day, r.cut, r.file, r.sha256 ?? r.sha256_ondisk, r.sha256 ? 'SEAL' : 'FOUND')).sort();
+    const b = ledger.map((r) => line(r.day, r.cut, r.file, r.hash, r.kind)).sort();
+    if (a.join('\n') !== b.join('\n')) faults.push('the copy\'s own aired.json does not give the same list as LEDGER-401.txt');
+  } catch (e) { faults.push(`episodes/aired.json could not be read: ${e.message}`); }
+  try {
+    const cuts = JSON.parse(readFileSync(join(root, 'episodes/latest.json'), 'utf8')).cuts;
+    if (!Array.isArray(cuts) || cuts.length !== 4) faults.push('episodes/latest.json does not name four cuts');
+    else for (const c of cuts) if (!c.sha256 || byFile.get(c.episode)?.hash !== c.sha256) faults.push(`the pointer and the list disagree on ${c.episode}`);
+  } catch (e) { faults.push(`episodes/latest.json could not be read: ${e.message}`); }
+  return { checked, faults };
+}
+
+/** The lists against each other: every map row is a manifest row, nothing lands twice, and the counts are the published ones. */
+function lists(manifest, map, ledger, expect) {
+  const faults = [];
+  const rows = new Map(manifest.split(/\r?\n/).filter(Boolean).map((l) => [l.slice(66), l.slice(0, 64)]));
+  for (const r of map) if (rows.get(r.from) !== r.hash) faults.push(`map row not in the manifest: ${r.id} ${r.from}`);
+  if (new Set(map.map((r) => r.to)).size !== map.length) faults.push('two map rows land on one path');
+  if (new Set(ledger.map((r) => r.file)).size !== ledger.length) faults.push('a cut is listed twice');
+  const got = { map: map.length, both: map.filter((r) => r.copies === 'both').length, cuts: ledger.length, seal: ledger.filter((r) => r.kind === 'SEAL').length, found: ledger.filter((r) => r.kind === 'FOUND').length };
+  for (const k of Object.keys(expect)) if (got[k] !== expect[k]) faults.push(`${k}: ${got[k]}, expected ${expect[k]}`);
+  return { checked: map.length + ledger.length, faults };
+}
+
+function say(name, { checked, faults }) {
+  if (checked === 0) faults.push('nothing was checked');
+  console.log(`${faults.length === 0 ? 'PASS' : 'FAIL'}  ${name}: ${checked} checked, ${faults.length} fault(s)`);
+  for (const f of faults.slice(0, 40)) console.log(`      ${f}`);
+  if (faults.length > 40) console.log(`      and ${faults.length - 40} more`);
+  return faults.length === 0;
+}
+
+function selfTest() {
+  const top = mkdtempSync(join(tmpdir(), 'check-copy-'));
+  let bad = 0, n = 0;
+  try {
+    const map = [
+      { id: 'D1', copies: 'both', from: 'days/x.json', to: 'agents/days/x.json', hash: sha('day x') },
+      { id: 'A1', copies: 'armA', from: 'proposal/p.json', to: 'agents/proposals/p.json', hash: sha('asks') },
+    ];
+    const cuts = [1, 2, 3, 4].map((c) => ({ day: '2000-01-01', cut: String(c), file: `c${c}.json`, hash: sha(`cut ${c}`), kind: c === 1 ? 'FOUND' : 'SEAL' }));
+    const aired = [{ day: '2000-01-01', cut: 2, file: 'replaced.json', sha256: sha('old') }, ...cuts.map((r) => ({ day: r.day, cut: Number(r.cut), file: r.file, [r.kind === 'SEAL' ? 'sha256' : 'sha256_ondisk']: r.hash }))];
+    const latest = { cuts: cuts.map((r) => ({ episode: r.file, sha256: r.hash })) };
+    const make = (arm) => {
+      const root = join(top, `t${n++}`);
+      const w = (rel, s) => { mkdirSync(dirname(join(root, rel)), { recursive: true }); writeFileSync(join(root, rel), s); };
+      w('agents/days/x.json', 'day x');
+      for (const d of ['agents/recall', 'agents/proposals']) mkdirSync(join(root, d), { recursive: true });
+      if (arm === 'armA') w('agents/proposals/p.json', 'asks');
+      for (const r of cuts) w(`episodes/${r.file}`, `cut ${r.cut}`);
+      w('episodes/aired.json', JSON.stringify(aired)); w('episodes/latest.json', JSON.stringify(latest));
+      w('episodes/engines.json', '{}'); w('episodes/next-snapshot.json', '{}');
+      return { root, w, rm: (rel) => rmSync(join(root, rel), { recursive: true }) };
+    };
+    const faultsOf = (arm, breakIt) => { const t = make(arm); breakIt(t); return [...c1(t.root, arm, map).faults, ...c2(t.root, cuts).faults]; };
+    const same = () => {};
+    // [what, arm, how it is broken, words the fault must carry; null means it must pass]
+    const cases = [
+      ['a whole Base passes', 'base', same, null],
+      ['a whole Arm A passes', 'armA', same, null],
+      ['a changed day file', 'base', (t) => t.w('agents/days/x.json', 'day y'), 'wrong bytes: agents/days/x.json'],
+      ['a missing day file', 'base', (t) => t.rm('agents/days/x.json'), 'missing: agents/days/x.json'],
+      ['a folder where a file should be', 'base', (t) => { t.rm('agents/days/x.json'); mkdirSync(join(t.root, 'agents/days/x.json')); }, 'not a plain file'],
+      ['the proposal in Base', 'base', (t) => t.w('agents/proposals/p.json', 'asks'), 'agents/proposals holds [p.json]'],
+      ['the proposal missing from Arm A', 'armA', (t) => t.rm('agents/proposals/p.json'), 'A1 missing'],
+      ['a second proposal in Arm A', 'armA', (t) => t.w('agents/proposals/q.json', '{}'), 'agents/proposals holds [p.json, q.json]'],
+      ['no recall folder', 'base', (t) => t.rm('agents/recall'), 'missing folder: agents/recall'],
+      ['something in recall', 'base', (t) => t.w('agents/recall/z.json', '{}'), 'agents/recall holds [z.json]'],
+      ['a changed cut with a producer hash', 'base', (t) => t.w('episodes/c2.json', 'cut 9'), 'wrong bytes: c2.json'],
+      ['a changed cut without one', 'base', (t) => t.w('episodes/c1.json', 'cut 9'), 'wrong bytes: c1.json'],
+      ['a missing cut, which the producer would skip in silence', 'base', (t) => t.rm('episodes/c3.json'), 'missing: c3.json'],
+      ['an extra file beside the cuts', 'base', (t) => t.w('episodes/air.log', ''), 'not expected in episodes: air.log'],
+      ['engines.json missing', 'base', (t) => t.rm('episodes/engines.json'), 'missing: episodes/engines.json'],
+      ['a ledger that names another cut', 'base', (t) => t.w('episodes/aired.json', JSON.stringify([...aired, { day: '2000-01-02', cut: 1, file: 'c9.json', sha256: sha('9') }])), 'does not give the same list'],
+      ['a found hash passed off as a producer hash', 'base', (t) => t.w('episodes/aired.json', JSON.stringify(aired.map((r) => (r.sha256_ondisk ? { day: r.day, cut: r.cut, file: r.file, sha256: r.sha256_ondisk } : r)))), 'does not give the same list'],
+      ['a pointer with another hash', 'base', (t) => t.w('episodes/latest.json', JSON.stringify({ cuts: latest.cuts.map((c, i) => (i === 3 ? { ...c, sha256: sha('no') } : c)) })), 'the pointer and the list disagree on c4.json'],
+      ['a pointer with three cuts', 'base', (t) => t.w('episodes/latest.json', JSON.stringify({ cuts: latest.cuts.slice(1) })), 'does not name four cuts'],
+    ];
+    const judge = (what, faults, words) => {
+      const pass = words === null ? faults.length === 0 : faults.some((f) => f.includes(words));
+      if (!pass) bad++;
+      console.log(`  ${pass ? 'ok  ' : 'FAIL'}  ${words === null ? '' : 'caught: '}${what}${pass ? '' : `  got ${JSON.stringify(faults)}`}`);
+    };
+    for (const [what, arm, breakIt, words] of cases) judge(what, faultsOf(arm, breakIt), words);
+    const man = map.map((r) => `${r.hash}  ${r.from}`).join('\n');
+    const counts = { map: 2, both: 1, cuts: 4, seal: 3, found: 1 };
+    judge('lists that agree pass', lists(man, map, cuts, counts).faults, null);
+    judge('a map row the manifest does not hold', lists(man.replace('days/x', 'days/w'), map, cuts, counts).faults, 'map row not in the manifest');
+    judge('a list one cut short', lists(man, map, cuts.slice(1), counts).faults, 'cuts: 3, expected 4');
+    judge('two rows on one path', lists(man, [...map, map[0]], cuts, counts).faults, 'two map rows land on one path');
+  } finally { rmSync(top, { recursive: true, force: true }); }
+  console.log(bad === 0 ? 'PASS  self-test' : `FAIL  self-test: ${bad} case(s)`);
+  return bad === 0;
+}
+
+try {
+  const [mode, a, b] = process.argv.slice(2);
+  let ok;
+  if (mode === '--self-test') ok = selfTest();
+  else {
+    const map = readMap(pinned('C1-MAP.txt')), ledger = readLedger(pinned('LEDGER-401.txt'));
+    const first = say('the lists agree', lists(pinned('FULL-MANIFEST.txt'), map, ledger, EXPECT));
+    if (mode === '--lists') ok = first;
+    else if (mode === '--cuts' && a) {
+      if (!existsSync(a)) throw new CannotCheck(`no such folder: ${a}`);
+      ok = say('the 401 cut files', cutFiles(a, ledger)) && first;
+    } else if (mode === '--copy' && (a === 'base' || a === 'armA') && b) {
+      if (!existsSync(b)) throw new CannotCheck(`no such folder: ${b}`);
+      const one = say(`C1, packet files in ${a}`, c1(b, a, map)), two = say(`C2, cuts in ${a}`, c2(b, ledger));
+      ok = first && one && two;
+    } else throw new CannotCheck('usage: --self-test | --lists | --cuts <folder> | --copy base|armA <folder>');
+  }
+  if (!ok) console.log('STOP. Nothing further is to be run.');
+  process.exitCode = ok ? 0 : 1;
+} catch (e) {
+  console.log(`CANNOT CHECK  ${e instanceof CannotCheck ? e.message : e.stack}`);
+  console.log('STOP. Nothing further is to be run.');
+  process.exitCode = 2;
+}
