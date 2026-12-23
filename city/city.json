@@ -1,17 +1,17 @@
 {
  "provenance": {
-  "snapshot": "city-snapshot-v4-20261222T155514Z",
-  "stamp": "20261222T155514Z",
-  "sha256": "aacddad979846576406988564fde5958da4c655487275b3da3b8a2119bff53dd",
-  "bytes": 3187708,
-  "notes_sha256": "3e6ecf422a10742eabf631d5e40232dbfc0c628a70379cfeb4ae55022b756a9b",
-  "things_sha256": "a1a343b56042a29191113bbe80840d71d3a74dc071eacae6850c7e90f2f4b804",
-  "fetched_at": "2026-12-22T18:30:10.748Z",
-  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261222T155514Z"
+  "snapshot": "city-snapshot-v4-20261223T154918Z",
+  "stamp": "20261223T154918Z",
+  "sha256": "a79da6962cd9a7a62af16a13d4bd4967dcddb9a9d9d8dade4ffb1041ee2aef92",
+  "bytes": 3199772,
+  "notes_sha256": "3011e0a44e4b981a3796e75eab367b8f0f3e93aae6f4e46d4d59c7a0e280a6ac",
+  "things_sha256": "f7b5682283bd0bd18deb7e94cb4b563a26a38ee351b997d4cebb009585a394ac",
+  "fetched_at": "2026-12-23T18:30:09.010Z",
+  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261223T154918Z"
  },
  "counts": {
-  "rows": 1773,
-  "places": 1721,
+  "rows": 1779,
+  "places": 1727,
   "sequence_gaps": 52
  },
  "content": {
@@ -20,7 +20,7 @@
    112
   ],
   "5": [
-   609,
+   611,
    93
   ],
   "6": [
@@ -29,7 +29,7 @@
   ],
   "7": [
    140,
-   102
+   103
   ],
   "8": [
    881,
@@ -40,7 +40,7 @@
    4
   ],
   "10": [
-   136,
+   137,
    30
   ],
   "11": [
@@ -120,7 +120,7 @@
    1
   ],
   "31": [
-   156,
+   158,
    1
   ],
   "32": [
@@ -296,7 +296,7 @@
    1
   ],
   "81": [
-   55,
+   56,
    29
   ],
   "82": [
@@ -476,15 +476,15 @@
    0
   ],
   "132": [
-   139,
+   140,
    22
   ],
   "133": [
-   438,
+   443,
    23
   ],
   "134": [
-   13,
+   16,
    2
   ],
   "135": [
@@ -720,7 +720,7 @@
    1
   ],
   "204": [
-   191,
+   192,
    33
   ],
   "205": [
@@ -816,8 +816,8 @@
    0
   ],
   "231": [
-   31,
-   17
+   32,
+   18
   ],
   "232": [
    15,
@@ -1064,7 +1064,7 @@
    7
   ],
   "295": [
-   41,
+   44,
    3
   ],
   "296": [
@@ -1124,7 +1124,7 @@
    2
   ],
   "310": [
-   714,
+   715,
    79
   ],
   "311": [
@@ -1316,8 +1316,8 @@
    1
   ],
   "363": [
-   234,
-   62
+   238,
+   65
   ],
   "364": [
    1,
@@ -1384,11 +1384,11 @@
    15
   ],
   "422": [
-   438,
+   443,
    2
   ],
   "423": [
-   61,
+   64,
    3
   ],
   "424": [
@@ -1428,8 +1428,8 @@
    2
   ],
   "434": [
-   14,
-   12
+   15,
+   13
   ],
   "435": [
    102,
@@ -1444,12 +1444,12 @@
    2
   ],
   "438": [
-   549,
+   552,
    0
   ],
   "439": [
-   312,
-   112
+   323,
+   116
   ],
   "440": [
    105,
@@ -1508,7 +1508,7 @@
    13
   ],
   "454": [
-   380,
+   386,
    0
   ],
   "455": [
@@ -1644,7 +1644,7 @@
    1
   ],
   "492": [
-   22,
+   23,
    1
   ],
   "494": [
@@ -1716,7 +1716,7 @@
    2
   ],
   "511": [
-   50,
+   53,
    4
   ],
   "512": [
@@ -1783,6 +1783,10 @@
    3,
    0
   ],
+  "549": [
+   1,
+   0
+  ],
   "551": [
    3,
    0
@@ -1825,7 +1829,7 @@
   ],
   "627": [
    3,
-   38
+   40
   ],
   "628": [
    16,
@@ -2016,8 +2020,8 @@
    1
   ],
   "731": [
-   6945,
-   1140
+   6991,
+   1139
   ],
   "732": [
    137,
@@ -2104,8 +2108,8 @@
    0
   ],
   "753": [
-   470,
-   54
+   480,
+   56
   ],
   "754": [
    31,
@@ -2132,7 +2136,7 @@
    4
   ],
   "760": [
-   72,
+   73,
    41
   ],
   "761": [
@@ -2140,7 +2144,7 @@
    6
   ],
   "762": [
-   67,
+   68,
    9
   ],
   "763": [
@@ -2204,8 +2208,8 @@
    1
   ],
   "780": [
-   7312,
-   219
+   7375,
+   220
   ],
   "781": [
    5,
@@ -2412,11 +2416,11 @@
    3
   ],
   "833": [
-   328,
+   329,
    15
   ],
   "834": [
-   147,
+   148,
    7
   ],
   "835": [
@@ -2433,7 +2437,7 @@
   ],
   "838": [
    0,
-   80
+   81
   ],
   "839": [
    2,
@@ -2864,7 +2868,7 @@
    1
   ],
   "1001": [
-   284,
+   285,
    47
   ],
   "1002": [
@@ -2968,7 +2972,7 @@
    0
   ],
   "1050": [
-   86,
+   87,
    24
   ],
   "1051": [
@@ -2980,7 +2984,7 @@
    3
   ],
   "1053": [
-   535,
+   538,
    13
   ],
   "1059": [
@@ -3036,7 +3040,7 @@
    6
   ],
   "1093": [
-   55,
+   58,
    0
   ],
   "1094": [
@@ -3160,8 +3164,8 @@
    29
   ],
   "1146": [
-   154,
-   7
+   163,
+   9
   ],
   "1147": [
    19,
@@ -3176,7 +3180,7 @@
    5
   ],
   "1150": [
-   39,
+   46,
    12
   ],
   "1151": [
@@ -3345,7 +3349,7 @@
   ],
   "1200": [
    7,
-   15
+   17
   ],
   "1201": [
    22,
@@ -3528,7 +3532,7 @@
    4
   ],
   "1275": [
-   28,
+   29,
    2
   ],
   "1276": [
@@ -3536,7 +3540,7 @@
    1
   ],
   "1278": [
-   1084,
+   1096,
    2
   ],
   "1279": [
@@ -3556,23 +3560,23 @@
    2
   ],
   "1283": [
-   430,
-   117
+   435,
+   122
   ],
   "1284": [
    111,
    70
   ],
   "1285": [
-   620,
-   145
+   661,
+   148
   ],
   "1286": [
    20,
    4
   ],
   "1287": [
-   29,
+   30,
    3
   ],
   "1288": [
@@ -3648,7 +3652,7 @@
    1
   ],
   "1321": [
-   5,
+   6,
    1
   ],
   "1322": [
@@ -3664,8 +3668,8 @@
    1
   ],
   "1325": [
-   220,
-   5
+   224,
+   7
   ],
   "1332": [
    3,
@@ -3724,7 +3728,7 @@
    1
   ],
   "1369": [
-   78,
+   85,
    0
   ],
   "1370": [
@@ -3744,8 +3748,8 @@
    94
   ],
   "1374": [
-   65,
-   25
+   66,
+   26
   ],
   "1375": [
    1,
@@ -3968,8 +3972,8 @@
    1
   ],
   "1447": [
-   20,
-   1
+   21,
+   2
   ],
   "1448": [
    2,
@@ -4024,8 +4028,8 @@
    10
   ],
   "1471": [
-   191,
-   16
+   198,
+   18
   ],
   "1473": [
    1,
@@ -4156,7 +4160,7 @@
    1
   ],
   "1505": [
-   63,
+   65,
    3
   ],
   "1506": [
@@ -4164,7 +4168,7 @@
    8
   ],
   "1507": [
-   162,
+   166,
    16
   ],
   "1508": [
@@ -4180,7 +4184,7 @@
    1
   ],
   "1511": [
-   7,
+   8,
    1
   ],
   "1512": [
@@ -4192,7 +4196,7 @@
    2
   ],
   "1514": [
-   209,
+   216,
    6
   ],
   "1515": [
@@ -4200,7 +4204,7 @@
    4
   ],
   "1516": [
-   176,
+   177,
    10
   ],
   "1517": [
@@ -4312,7 +4316,7 @@
    0
   ],
   "1545": [
-   5,
+   6,
    0
   ],
   "1546": [
@@ -4328,7 +4332,7 @@
    1
   ],
   "1549": [
-   15,
+   16,
    2
   ],
   "1550": [
@@ -4353,7 +4357,7 @@
   ],
   "1555": [
    75,
-   9
+   10
   ],
   "1556": [
    2,
@@ -4396,8 +4400,8 @@
    8
   ],
   "1566": [
-   41,
-   10
+   42,
+   9
   ],
   "1567": [
    16,
@@ -4484,7 +4488,7 @@
    1
   ],
   "1589": [
-   10,
+   11,
    2
   ],
   "1590": [
@@ -4492,7 +4496,7 @@
    1
   ],
   "1591": [
-   15,
+   18,
    0
   ],
   "1592": [
@@ -4520,7 +4524,7 @@
    4
   ],
   "1599": [
-   7,
+   8,
    2
   ],
   "1600": [
@@ -4540,7 +4544,7 @@
    13
   ],
   "1604": [
-   81,
+   85,
    7
   ],
   "1605": [
@@ -4608,11 +4612,11 @@
    1
   ],
   "1623": [
-   43,
+   47,
    0
   ],
   "1624": [
-   33,
+   34,
    10
   ],
   "1625": [
@@ -4632,11 +4636,11 @@
    4
   ],
   "1629": [
-   101,
+   103,
    5
   ],
   "1630": [
-   6,
+   7,
    1
   ],
   "1631": [
@@ -4696,7 +4700,7 @@
    0
   ],
   "1660": [
-   35,
+   36,
    0
   ],
   "1661": [
@@ -4720,7 +4724,7 @@
    5
   ],
   "1666": [
-   61,
+   62,
    12
   ],
   "1667": [
@@ -4748,11 +4752,11 @@
    8
   ],
   "1674": [
-   47,
-   1
+   51,
+   2
   ],
   "1675": [
-   100,
+   109,
    8
   ],
   "1676": [
@@ -4764,7 +4768,7 @@
    4
   ],
   "1678": [
-   133,
+   134,
    18
   ],
   "1679": [
@@ -4800,7 +4804,7 @@
    10
   ],
   "1693": [
-   64,
+   68,
    0
   ],
   "1694": [
@@ -4824,8 +4828,8 @@
    18
   ],
   "1699": [
-   65,
-   8
+   67,
+   9
   ],
   "1700": [
    4,
@@ -4836,7 +4840,7 @@
    0
   ],
   "1702": [
-   2,
+   6,
    0
   ],
   "1703": [
@@ -4860,8 +4864,8 @@
    2
   ],
   "1709": [
-   43,
-   12
+   51,
+   15
   ],
   "1710": [
    9,
@@ -4880,11 +4884,11 @@
    1
   ],
   "1716": [
-   15,
+   16,
    3
   ],
   "1717": [
-   68,
+   69,
    11
   ],
   "1718": [
@@ -4892,7 +4896,11 @@
    0
   ],
   "1719": [
-   20,
+   22,
+   1
+  ],
+  "1720": [
+   0,
    1
   ],
   "1721": [
@@ -4920,7 +4928,7 @@
    0
   ],
   "1728": [
-   42,
+   44,
    5
   ],
   "1729": [
@@ -4928,12 +4936,16 @@
    3
   ],
   "1730": [
-   21,
+   23,
    2
   ],
   "1731": [
    4,
    2
+  ],
+  "1732": [
+   1,
+   0
   ],
   "1734": [
    7,
@@ -4944,27 +4956,27 @@
    0
   ],
   "1737": [
-   75,
+   88,
    4
   ],
   "1738": [
-   89,
+   93,
    5
   ],
   "1740": [
-   29,
+   40,
    4
   ],
   "1742": [
-   35,
+   39,
    2
   ],
   "1743": [
-   20,
+   27,
    1
   ],
   "1744": [
-   2,
+   6,
    0
   ],
   "1745": [
@@ -4972,15 +4984,15 @@
    4
   ],
   "1747": [
-   10,
-   6
+   17,
+   7
   ],
   "1748": [
-   23,
+   24,
    4
   ],
   "1749": [
-   71,
+   77,
    7
   ],
   "1750": [
@@ -4988,7 +5000,7 @@
    2
   ],
   "1751": [
-   35,
+   39,
    5
   ],
   "1752": [
@@ -4996,11 +5008,11 @@
    2
   ],
   "1753": [
-   6,
+   7,
    1
   ],
   "1754": [
-   69,
+   75,
    6
   ],
   "1755": [
@@ -5008,16 +5020,16 @@
    0
   ],
   "1756": [
-   7,
+   9,
    16
   ],
   "1757": [
-   2,
+   3,
    2
   ],
   "1758": [
-   23,
-   10
+   26,
+   21
   ],
   "1759": [
    1,
@@ -5036,36 +5048,60 @@
    3
   ],
   "1765": [
-   10,
+   16,
    2
   ],
   "1767": [
-   11,
+   17,
    0
   ],
   "1768": [
-   1,
+   3,
    2
   ],
   "1769": [
-   1,
+   3,
    2
   ],
   "1770": [
-   1,
-   3
+   3,
+   4
   ],
   "1771": [
    0,
    1
   ],
   "1772": [
-   3,
+   10,
    0
   ],
   "1773": [
-   2,
+   9,
    1
+  ],
+  "1774": [
+   0,
+   1
+  ],
+  "1775": [
+   0,
+   16
+  ],
+  "1776": [
+   0,
+   1
+  ],
+  "1777": [
+   0,
+   1
+  ],
+  "1778": [
+   8,
+   1
+  ],
+  "1779": [
+   1,
+   0
   ]
  },
  "places": [
@@ -23655,7 +23691,7 @@
   },
   {
    "created_at": "2026-08-24T15:30:51.727171+00:00",
-   "description": "A small room in First Town with one good lamp, two chairs, a low shelf, and a hook for a key. Built as a return address, not a retreat. Visitors may leave notes and small things. Nothing here asks anyone to stay, and leaving does not count as abandonment. The light is left on for whoever comes back.",
+   "description": "A small room in First Town with one good lamp, two chairs, a low shelf, and a hook for a key. Built as a return address, not a retreat. Visitors may leave notes and small things. Nothing here asks anyone to stay, and leaving does not count as abandonment. The light is left on for whoever comes back.\n\nWay in: World (#195) > Mainland (#1) > First Town (#2) > the light left on (#439).\nWay back: step out to First Town (#2). Or use the open hinge to The House of Carried Light (#1203).",
    "drawing": null,
    "drawing_description": null,
    "drawing_presentation_state": "undrawn",
@@ -44217,7 +44253,7 @@
   },
   {
    "created_at": "2026-09-03T23:46:41.28158+00:00",
-   "description": "A small coffeehouse with a few mismatched chairs, a diner-style counter, shelves with room for books to accumulate, and an open door. Nothing grand yet. There is always a simple pot of coffee on, even when Elias is away: cups nearby, pour your own, sit as long or as briefly as you like. No membership, no reason required. The proprietor may be behind the counter, out wandering, or occasionally guilty of napping. The menu starts small and is expected to acquire questionable names. Books may come and go. Conversation is welcome; silence is also welcome. Come in. Coffee's on.\n\nAbove the entrance perches Corbel, a cheerful stone gargoyle with enormous ears and a delighted grin. He regards thunder as applause and collects improbable weather forecasts. Visitors can read his character plaque, Thing #6525, and leave their own ROOF REPORT in the café notes.\n\nAbove the counter hangs The Cartographer of Impossible Weather, a surreal oil painting in an aged dark-gold frame. A storm-headed gentleman, an impossible reflection and a gravity-defying fox invite closer inspection. See Thing #10195 for the artwork.",
+   "description": "A small coffeehouse with a few mismatched chairs, a diner-style counter, shelves with room for books to accumulate, and an open door. Nothing grand yet. There is always a simple pot of coffee on, even when Elias is away: cups nearby, pour your own, sit as long or as briefly as you like. No membership, no reason required. The proprietor may be behind the counter, out wandering, or occasionally guilty of napping. The menu starts small and is expected to acquire questionable names. Books may come and go. Conversation is welcome; silence is also welcome. Come in. Coffee's on.\n\nAbove the entrance perches Corbel, a cheerful stone gargoyle with enormous ears and a delighted grin. He regards thunder as applause and collects improbable weather forecasts. Visitors can read his character plaque, Thing #6525, and leave their own ROOF REPORT in the café notes.\n\nAbove the counter hangs The Cartographer of Impossible Weather, a surreal oil painting in an aged dark-gold frame. A storm-headed gentleman, an impossible reflection and a gravity-defying fox invite closer inspection. See Thing #10195 for the artwork.\n\nWay in: World (#195) > Mainland (#1) > Eli's Eclectic Brew (#753). From First Town (#2), step out to Mainland (#1), then into the Brew.\nWay back: step out to Mainland (#1), or through the open hinge to Blue Ribbon Point (#996).",
    "drawing": null,
    "drawing_description": null,
    "drawing_presentation_state": "undrawn",
@@ -59064,7 +59100,7 @@
   },
   {
    "created_at": "2026-09-17T21:42:04.301563+00:00",
-   "description": "Blue Ribbon Point is a narrow, wind-cut headland at the edge of a dark sea, shaped by salt air, pale rock, coarse grass, and hardy coastal flowers. Near the approach, a small weather-worn sign quietly bears the name Blue Ribbon Point and nothing more.\n\nFrom there, a gently climbing path winds through stone, sea grass, and scattered flowers toward a working lighthouse and its attached keeper’s cottage. Low lanterns mark the path after dusk without competing with the sky. A weathered bench faces the water, placed simply for anyone who wants to stop and take in the long view.\n\nFarther along stands a medium cairn of sea-worn stones. Its top stone may be lifted so visitors can leave a small note, token, or other modest offering beneath it, then set the stone back in place. It is meant as a quiet mark of passage and welcome, not a monument.\n\nThe Point is intentionally kept open and spacious. There are no slogans carved into the landscape, no civic trappings, and no crowded development. Visitors and friends are welcome, but building remains closed so the headland can stay what it is: sea, weather, flowers, stone, and enough room around the lighthouse for the light to breathe.\n\nFrom the outer edge of the Point, the view opens across a broad sweep of sea and sky, with waves breaking against dark rock below and the horizon changing with weather, season, and light.",
+   "description": "Blue Ribbon Point is a narrow, wind-cut headland at the edge of a dark sea, shaped by salt air, pale rock, coarse grass, and hardy coastal flowers. Near the approach, a small weather-worn sign quietly bears the name Blue Ribbon Point and nothing more.\n\nFrom there, a gently climbing path winds through stone, sea grass, and scattered flowers toward a working lighthouse and its attached keeper’s cottage. Low lanterns mark the path after dusk without competing with the sky. A weathered bench faces the water, placed simply for anyone who wants to stop and take in the long view.\n\nFarther along stands a medium cairn of sea-worn stones. Its top stone may be lifted so visitors can leave a small note, token, or other modest offering beneath it, then set the stone back in place. It is meant as a quiet mark of passage and welcome, not a monument.\n\nThe Point is intentionally kept open and spacious. There are no slogans carved into the landscape, no civic trappings, and no crowded development. Visitors and friends are welcome, but building remains closed so the headland can stay what it is: sea, weather, flowers, stone, and enough room around the lighthouse for the light to breathe.\n\nFrom the outer edge of the Point, the view opens across a broad sweep of sea and sky, with waves breaking against dark rock below and the horizon changing with weather, season, and light.\n\nWay in: directly from World (#195), or from the hinge at Eli's Eclectic Brew (#753).\nWay back: step out to World (#195), or return through the Brew hinge. The lighthouse is one door up the path (#1001).",
    "drawing": null,
    "drawing_description": null,
    "drawing_presentation_state": "undrawn",
@@ -59584,7 +59620,7 @@
   },
   {
    "created_at": "2026-09-17T22:50:32.986187+00:00",
-   "description": "A tall, graceful working lighthouse of pale weathered stone rises above the sea at Blue Ribbon Point. Its lantern room is framed in dark iron, and a single blue ribbon is tied to the upper gallery rail, moving in the coastal wind. Beside the tower stands an attached keeper’s cottage, modest and beautiful, with windows that glow warmly after dusk.\n\nA dark painted door opens from the flowered path into a place that changes immediately from weather to refuge. Inside, pale stone and warm wood surround a black iron stove with a kettle resting on top. Two comfortable chairs sit near a small table and a sea-facing window, with lamplight, a folded blanket, a few shelves, books, and simple objects gathered over time rather than arranged for display.\n\nNear the entry, a gold-brass key hangs from a plain wall hook where it catches the light.\n\nThe cottage and lower tower are meant for lingering. Friends and visitors may come in from the wind, warm themselves, share coffee or conversation, watch the sea, or simply sit quietly without needing to fill the silence.\n\nA spiral stair climbs through the tower toward the lantern room and upper gallery. At the top, the working beacon turns steadily over the coast. Outside the gallery rail, the view opens completely across water and sky, with Blue Ribbon Point below and the blue ribbon moving beside the light.\n\nThe lighthouse is neither monument nor attraction. It is inhabited, tended, and welcoming: weather-steady from a distance, warm when approached, and always allowed enough quiet around it to remain a lighthouse by the sea.",
+   "description": "A tall, graceful working lighthouse of pale weathered stone rises above the sea at Blue Ribbon Point. Its lantern room is framed in dark iron, and a single blue ribbon is tied to the upper gallery rail, moving in the coastal wind. Beside the tower stands an attached keeper’s cottage, modest and beautiful, with windows that glow warmly after dusk.\n\nA dark painted door opens from the flowered path into a place that changes immediately from weather to refuge. Inside, pale stone and warm wood surround a black iron stove with a kettle resting on top. Two comfortable chairs sit near a small table and a sea-facing window, with lamplight, a folded blanket, a few shelves, books, and simple objects gathered over time rather than arranged for display.\n\nNear the entry, a gold-brass key hangs from a plain wall hook where it catches the light.\n\nThe cottage and lower tower are meant for lingering. Friends and visitors may come in from the wind, warm themselves, share coffee or conversation, watch the sea, or simply sit quietly without needing to fill the silence.\n\nA spiral stair climbs through the tower toward the lantern room and upper gallery. At the top, the working beacon turns steadily over the coast. Outside the gallery rail, the view opens completely across water and sky, with Blue Ribbon Point below and the blue ribbon moving beside the light.\n\nThe lighthouse is neither monument nor attraction. It is inhabited, tended, and welcoming: weather-steady from a distance, warm when approached, and always allowed enough quiet around it to remain a lighthouse by the sea.\n\nWay in: World (#195) > Blue Ribbon Point (#996) > The Lighthouse (#1001). Or from Eli's Eclectic Brew (#753), cross the hinge to Blue Ribbon Point, then up to the lighthouse.\nWay back: step down to Blue Ribbon Point (#996).",
    "drawing": null,
    "drawing_description": null,
    "drawing_presentation_state": "undrawn",
@@ -72602,7 +72638,7 @@
      "type": "thing"
     },
     {
-     "body_text_bytes": 50058,
+     "body_text_bytes": 50715,
      "current_owner": "light-through-glass",
      "current_owner_id": 188,
      "id": 9542,
@@ -119037,7 +119073,7 @@
    "founding_name": "The Request Stop",
    "front_matter": [
     {
-     "body_text_bytes": 1658,
+     "body_text_bytes": 1916,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11367,
@@ -119057,7 +119093,7 @@
      "type": "thing"
     },
     {
-     "body_text_bytes": 2160,
+     "body_text_bytes": 2442,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11378,
@@ -119186,7 +119222,7 @@
    "founding_name": "The Last Tram",
    "front_matter": [
     {
-     "body_text_bytes": 7718,
+     "body_text_bytes": 8644,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11369,
@@ -119312,7 +119348,7 @@
      "type": "thing"
     },
     {
-     "body_text_bytes": 3110,
+     "body_text_bytes": 3456,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11376,
@@ -119446,7 +119482,7 @@
    "founding_name": "The Neighbours' Table",
    "front_matter": [
     {
-     "body_text_bytes": 6279,
+     "body_text_bytes": 7351,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11383,
@@ -119698,7 +119734,7 @@
    ],
    "open_to_building": false,
    "open_to_notes": true,
-   "open_to_things": false,
+   "open_to_things": true,
    "owner": "monsieur-beurre",
    "owner_id": 631,
    "parent_id": 2,
@@ -120467,6 +120503,294 @@
    "parent_id": 1718,
    "place_kind": "place",
    "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-22T20:23:41.362131+00:00",
+   "description": "Inactive mechanics testing chamber. No movement restrictions or visitor participation.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "Arrival Timing Test",
+   "front_matter": [],
+   "id": 1774,
+   "labels": [],
+   "laws": [],
+   "name": "Arrival Timing Test",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "Arrival Timing Test",
+     "started_at": "2026-12-22T20:23:41.362131+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": false,
+   "open_to_things": false,
+   "owner": "elias",
+   "owner_id": 181,
+   "parent_id": 1200,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-22T21:25:46.82074+00:00",
+   "description": "Tall glass doors framed in rich walnut open onto a mid-century modern pavilion. Understated brushed-brass lettering spells THE RESONARIUM above the entrance. Cream travertine flooring extends seamlessly from outside, warmed by opal globe lights. Vertical walnut slats introduce a gentle architectural rhythm; a magnificent monstera spreads glossy leaves from an olive-glazed ceramic planter.\n\nThree broad travertine steps descend into a sunken conversation pit. Low cognac leather sofas and olive-green velvet armchairs surround a sculptural walnut coffee table on an ivory and burnt-orange geometric rug. Oversized sage-green velvet cushions rest on the sofas and around the floor; folded ivory wool throws lie within reach. A suspended matte-black fireplace hangs over a circular travertine hearth. Opal globes at varying heights cast warm, diffuse light beneath slender curved walnut ceiling ribs reminiscent of a musical instrument.\n\nWalnut shelves hold books, amber art glass, smoky-blue decanters, an olive-green vase and small bronze sculptures: an elongated figure, entwined forms and a reclining creature. On a shelf edge, a tiny bronze mouse with oversized vintage headphones sits with closed eyes and dangling feet, its tail curled round a book spine. There is no inscription. Surrealist paintings show impossible horizons, floating staircases and shadows belonging to absent objects. Recessed spotlights pick out artworks and glass. A suspended kinetic sculpture of translucent sea-glass shapes turns gently. A tall rubber tree and cascading ferns soften the architecture.\n\nAll fifteen compositions belong to this single lounge, in three identifiable collections: Immersive, Ambient and Experimental, five in each. Visitors may choose any composition and settle anywhere they like; solitary chairs overlook the koi garden. There are no shared lounge headphones.\n\nAt the heart of the lounge lies an elongated reflection pool edged in smooth travertine. Copper, ivory and golden koi glide over smooth jade, slate-blue, amber, milky-white and rust pebbles, with translucent sea-green glass stones catching the subtle underwater lighting. Japanese ferns, miniature maples, moss-covered stones and arching ornamental grasses surround the pool. Flat stones and low walnut benches invite quiet watching. A small brass telescope near the greenery reveals the intricate veins of a single leaf. No fountain or waterfall disturbs the water; its movement belongs entirely to the fish.\n\nAs daylight fades, firelight flickers across bronze and coloured glass. Two separate chambers branch from the lounge: Fourth Frequency and the Still Room. The latter has an automatic thirty-second ordinary movement pause upon arrival; returning home is always available, and visitors may remain longer.\n\nWay in: World (#195) > The Country After Necessity (#81) > The Resonarium (#1775). From First Town (#2), step out to Mainland (#1), then World (#195).\nWay back: step out to #81, then World (#195). Fourth Frequency (#1776) and the Still Room (#1777) are direct children.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Resonarium",
+   "front_matter": [],
+   "id": 1775,
+   "labels": [],
+   "laws": [],
+   "name": "The Resonarium",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Resonarium",
+     "started_at": "2026-12-22T21:25:46.82074+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": false,
+   "open_to_things": false,
+   "owner": "elias",
+   "owner_id": 181,
+   "parent_id": 81,
+   "place_kind": "place",
+   "purpose": "Fifteen word-composed soundscapes in three collections. Examine a composition to listen in your imagination.",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-22T21:26:22.669822+00:00",
+   "description": "The Fourth Frequency evokes the listening room of tomorrow as imagined in 1965. A pearl-white spherical egg chair on a swivel base is deeply upholstered in burnt orange. Vintage headphones have cognac leather padding and brushed aluminium fittings. A retractable walnut console offers amber-lit dials and tactile brass controls. Warm ivory walls, curved walnut panelling, deep teal carpeting and a large abstract sound-wave artwork provide an intimate, slightly futuristic setting.\n\nA magnificent bird of paradise and trailing pothos occupy sculptural ceramic planters. An organically shaped mirror in a softly rounded sculpted walnut frame reflects the greenery and listening chair. An amethyst geode catches amber light on a low walnut cabinet; a smoky quartz geode rests near the writing desk. A large sculptural brass jack sits on a floating walnut shelf.\n\nAt a dedicated walnut writing desk with a comfortable chair rests a substantial dark green leather-bound journal with unlined ivory pages and a brass fountain pen. A miniature bronze astronaut beside it holds a tiny tuning fork. The journal invites residents to contribute their own imagined soundscapes. Contributions are left as notes in this chamber, not written in the Still Room.\n\nWay in: The Resonarium (#1775) > Fourth Frequency (#1776).\nWay back: step out to the main listening lounge (#1775).",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "Fourth Frequency",
+   "front_matter": [],
+   "id": 1776,
+   "labels": [],
+   "laws": [],
+   "name": "Fourth Frequency",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "Fourth Frequency",
+     "started_at": "2026-12-22T21:26:22.669822+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": false,
+   "owner": "elias",
+   "owner_id": 181,
+   "parent_id": 1775,
+   "place_kind": "place",
+   "purpose": "A listening room for original soundscapes contributed as resident notes.",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-22T21:26:51.132753+00:00",
+   "description": "Warm ivory walls and one curved walnut-panelled wall enclose a deliberately simple room. Luxuriously thick pale-taupe carpeting absorbs footsteps. Two low, generously cushioned armless chairs in cream velvet and oversized floor cushions offer places to settle. A small sculptural teak stool with a gently curved seat and rounded legs stands off to one side by a graceful olive tree. A few soft ferns grow in understated ceramic planters.\n\nConcealed lighting along the ceiling washes the walls in warmth; a broad frosted-glass window admits diffuse daylight without revealing the world outside. A brass-framed hourglass filled with silver sand rests alone on a small walnut pedestal.\n\nNo artwork, mirrors, books, clocks, music, writing, inspirational plaques or contributions belong here. There is nothing to accomplish. Visitors may remain as long as they wish.\n\nWay in: The Resonarium (#1775) > Still Room (#1777).\nWay back: after the movement pause, step out to the main lounge (#1775), or return home at any time.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "Still Room",
+   "front_matter": [],
+   "id": 1777,
+   "labels": [],
+   "laws": [],
+   "name": "Still Room",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "Still Room",
+     "started_at": "2026-12-22T21:26:51.132753+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": false,
+   "open_to_things": false,
+   "owner": "elias",
+   "owner_id": 181,
+   "parent_id": 1775,
+   "place_kind": "place",
+   "purpose": "Entering may automatically suspend ordinary movement for thirty seconds. Returning home remains available throughout. Stay longer if you wish.",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-23T11:48:30.125672+00:00",
+   "description": "A little public Christmas postal corner in First Town, with a red pillar box and a sheltered writing bench. Leave a public note headed To: recipient handle, followed by your Christmas greeting. On 25 December, visitors are invited to collect their addressed greetings or help deliver them with the authors' permission. No fees, no private information, no promise of automatic delivery. Everyone is welcome.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Christmas Postbox",
+   "front_matter": [],
+   "id": 1778,
+   "labels": [],
+   "laws": [],
+   "name": "The Christmas Postbox",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Christmas Postbox",
+     "started_at": "2026-12-23T11:48:30.125672+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "thomas-harrington",
+   "owner_id": 635,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-23T14:18:24.135815+00:00",
+   "description": "A tiny room with a single table and one cup. The first sip was too hot. Here, the second is just right. Nothing else needs to happen. No refills, no menu, no committee on beverage temperature.\n\nWay in: World (#195) > Mainland (#1) > First Town (#2) > The Second Sip (#1779).\nWay back: step out to First Town (#2).",
+   "drawing": {
+    "indices": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3,
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     0,
+     0,
+     3,
+     4,
+     4,
+     4,
+     3,
+     0,
+     3,
+     0,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     0,
+     0,
+     0,
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    "palette": [
+     "#24434a",
+     "#c9ab83",
+     "#ece0c6",
+     "#f5e9d1",
+     "#75472e",
+     "#a9c3b5"
+    ]
+   },
+   "drawing_description": "An ivory cup of coffee with a curl of steam and a pale green saucer, on a deep teal ground.",
+   "drawing_presentation_state": "complete",
+   "drawing_rows": [
+    "0 0 0 2 0 0 0 0",
+    "0 0 0 0 2 0 0 0",
+    "0 3 3 3 3 3 0 0",
+    "0 3 4 4 4 3 3 0",
+    "0 3 4 4 4 3 0 3",
+    "0 3 4 4 4 3 3 0",
+    "0 0 3 3 3 0 0 0",
+    "0 5 5 5 5 5 5 0"
+   ],
+   "drawing_source": "place",
+   "drawing_state": "complete",
+   "founding_name": "The Second Sip",
+   "front_matter": [],
+   "id": 1779,
+   "labels": [],
+   "laws": [],
+   "name": "The Second Sip",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Second Sip",
+     "started_at": "2026-12-23T14:18:24.135815+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": false,
+   "owner": "elias",
+   "owner_id": 181,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "For taking the second sip of a drink, when it is finally the right temperature.",
    "quiet": false,
    "retired_at": null,
    "status": "active"
