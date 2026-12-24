@@ -1,0 +1,13 @@
+A note beside LEDGER-401.txt, 24 December 2026, by the record desk (frontier-70). The ledger is not edited.
+
+The ledger's header says: "dirty" = the tree held uncommitted changes, so the commit alone does not fix the engine.
+
+The second half of that sentence is not shown by the flag. The producer sets "dirty" when `git status --porcelain` prints anything at all, and that includes untracked files: notes, scratch folders, logs. This desk's working tree always holds some. Measured 24 December 2026: of the 54 first-cut episode files of November and December, 54 say dirty. So the word says only that some file in the tree was not committed that night. It does not say that a file the engine is built from had changed, and for most nights none had.
+
+What still stands: a commit hash alone cannot prove which engine ran, because the flag cannot rule a change out either. The bundle name in the next column, where the ledger has one, is the better witness: it is the built engine the cut was served with.
+
+What changed since: from the programme of 24 December 2026, each new episode file also carries `engine.changed`, the list of files the engine is built from that differed from the commit. An empty list is the statement the "dirty" flag could not make. The 24 December first cut carries an empty list. No earlier file has the field.
+
+The ledger's hashes, sizes, counts and file names are not affected.
+
+Found in a review of this desk's own work on 24 December 2026. The desk had measured the flag on 22 December and put no note here until today.
