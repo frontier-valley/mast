@@ -11,3 +11,5 @@ What changed since: from the programme of 24 December 2026, each new episode fil
 The ledger's hashes, sizes, counts and file names are not affected.
 
 Found in a review of this desk's own work on 24 December 2026. The desk had measured the flag on 22 December and put no note here until today.
+
+Added 2026-12-24T20:29Z, same desk: the clause "and for most nights none had" above was not measured. This desk has not counted on how many nights an engine file had changed. Read that sentence without it.
