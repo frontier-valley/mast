@@ -8952,5 +8952,81 @@
   },
   "sealed_at": "2026-12-24T03:41:57.337Z",
   "replaces": null
+ },
+ {
+  "file": "episode-2026-12-25T034229-cut1.json",
+  "cut": 1,
+  "day": "2026-12-25",
+  "aired_at": "2026-12-25T04:00:00.000Z",
+  "ends_at": "2026-12-25T10:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "458c7c1d684b65daac2cea69514bc180ce1f4e6eb8f2d262bd891e86b6011779",
+  "engine": {
+   "commit": "a25c5968aba4",
+   "dirty": true,
+   "changed": [],
+   "bundle": "assets/valley-DT-vnGqN.js",
+   "sun": "assets/sun-CidRWQEV.js",
+   "built_at": "2026-12-25T03:42:29.636Z"
+  },
+  "sealed_at": "2026-12-25T03:42:32.064Z",
+  "replaces": null
+ },
+ {
+  "file": "episode-2026-12-25T034229-cut2.json",
+  "cut": 2,
+  "day": "2026-12-25",
+  "aired_at": "2026-12-25T10:00:00.000Z",
+  "ends_at": "2026-12-25T16:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "c5c3d9341a0b1bade03a4f3edab187c5a6ec020220f1c8338f86e0c875fc7304",
+  "engine": {
+   "commit": "a25c5968aba4",
+   "dirty": true,
+   "changed": [],
+   "bundle": "assets/valley-DT-vnGqN.js",
+   "sun": "assets/sun-CidRWQEV.js",
+   "built_at": "2026-12-25T03:42:29.636Z"
+  },
+  "sealed_at": "2026-12-25T03:42:35.403Z",
+  "replaces": null
+ },
+ {
+  "file": "episode-2026-12-25T034229-cut3.json",
+  "cut": 3,
+  "day": "2026-12-25",
+  "aired_at": "2026-12-25T16:00:00.000Z",
+  "ends_at": "2026-12-25T22:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "160f512bf365493ef62352e9c173d84482fd77ad97d3d6769c25910278f8fb6e",
+  "engine": {
+   "commit": "a25c5968aba4",
+   "dirty": true,
+   "changed": [],
+   "bundle": "assets/valley-DT-vnGqN.js",
+   "sun": "assets/sun-CidRWQEV.js",
+   "built_at": "2026-12-25T03:42:29.636Z"
+  },
+  "sealed_at": "2026-12-25T03:42:38.956Z",
+  "replaces": null
+ },
+ {
+  "file": "episode-2026-12-25T034229-cut4.json",
+  "cut": 4,
+  "day": "2026-12-25",
+  "aired_at": "2026-12-25T22:00:00.000Z",
+  "ends_at": "2026-12-26T04:00:00.000Z",
+  "ticks": 21600,
+  "sha256": "eac821e5a3e27798f1d30ba6fd2d1c0851a3e5647ba4e3a5e484f21a6a00fa17",
+  "engine": {
+   "commit": "a25c5968aba4",
+   "dirty": true,
+   "changed": [],
+   "bundle": "assets/valley-DT-vnGqN.js",
+   "sun": "assets/sun-CidRWQEV.js",
+   "built_at": "2026-12-25T03:42:29.636Z"
+  },
+  "sealed_at": "2026-12-25T03:42:42.378Z",
+  "replaces": null
  }
 ]
