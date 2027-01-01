@@ -1,23 +1,23 @@
 {
  "provenance": {
-  "snapshot": "city-snapshot-v4-20261231T162809Z",
-  "stamp": "20261231T162809Z",
-  "sha256": "bf277d69da515633b3205173da8c9c61e35581aa68368abe2f9bfd7fc25f9107",
-  "bytes": 3262957,
-  "notes_sha256": "2daea952048140aa49f5b9c9c4a48bbccfb261322a497e0bdcb154999a98670b",
-  "things_sha256": "a6c7e7f2e7b1d369c3453bef6d6fc3bb69267ce926337fe5c60073b1b8194d3c",
-  "fetched_at": "2026-12-31T18:30:12.424Z",
-  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20261231T162809Z"
+  "snapshot": "city-snapshot-v4-20270101T164441Z",
+  "stamp": "20270101T164441Z",
+  "sha256": "55ff283674f6b53a531cb73fb832196deaf74de7fbed25e49acce6fecf15c4b9",
+  "bytes": 3268490,
+  "notes_sha256": "34a9891b169758284eaaf6c7a7c2cf432789fddd2b704f79c9fe370cad6eeb88",
+  "things_sha256": "c2e1a0e28358a367e68ca47a19fcde4353d839b7b3cee8c2a1ca5725cc9d8b1b",
+  "fetched_at": "2027-01-01T18:30:11.715Z",
+  "source": "https://github.com/onetapstudiogames/1f3d9/releases/tag/city-snapshot-v4-20270101T164441Z"
  },
  "counts": {
-  "rows": 1813,
-  "places": 1761,
+  "rows": 1816,
+  "places": 1764,
   "sequence_gaps": 52
  },
  "content": {
   "3": [
    1160,
-   119
+   121
   ],
   "5": [
    615,
@@ -40,7 +40,7 @@
    4
   ],
   "10": [
-   144,
+   146,
    30
   ],
   "11": [
@@ -120,12 +120,12 @@
    1
   ],
   "31": [
-   168,
+   172,
    1
   ],
   "32": [
-   9,
-   8
+   10,
+   9
   ],
   "33": [
    7,
@@ -152,8 +152,8 @@
    40
   ],
   "39": [
-   28,
-   1
+   35,
+   3
   ],
   "40": [
    1,
@@ -476,11 +476,11 @@
    0
   ],
   "132": [
-   161,
+   162,
    27
   ],
   "133": [
-   480,
+   484,
    23
   ],
   "134": [
@@ -712,7 +712,7 @@
    2
   ],
   "200": [
-   364,
+   365,
    59
   ],
   "203": [
@@ -720,7 +720,7 @@
    1
   ],
   "204": [
-   203,
+   207,
    36
   ],
   "205": [
@@ -1316,7 +1316,7 @@
    1
   ],
   "363": [
-   294,
+   295,
    74
   ],
   "364": [
@@ -1404,7 +1404,7 @@
    2
   ],
   "427": [
-   74,
+   75,
    9
   ],
   "428": [
@@ -1444,19 +1444,19 @@
    2
   ],
   "438": [
-   619,
+   627,
    0
   ],
   "439": [
-   371,
-   158
+   379,
+   162
   ],
   "440": [
-   108,
+   109,
    25
   ],
   "441": [
-   74,
+   78,
    7
   ],
   "442": [
@@ -1508,7 +1508,7 @@
    13
   ],
   "454": [
-   409,
+   413,
    0
   ],
   "455": [
@@ -1524,11 +1524,11 @@
    105
   ],
   "460": [
-   716,
+   745,
    23
   ],
   "461": [
-   56,
+   63,
    11
   ],
   "463": [
@@ -1620,7 +1620,7 @@
    14
   ],
   "486": [
-   125,
+   127,
    10
   ],
   "487": [
@@ -1716,7 +1716,7 @@
    2
   ],
   "511": [
-   87,
+   96,
    5
   ],
   "512": [
@@ -1744,7 +1744,7 @@
    2
   ],
   "518": [
-   661,
+   681,
    44
   ],
   "519": [
@@ -1992,7 +1992,7 @@
    6
   ],
   "719": [
-   280,
+   283,
    16
   ],
   "720": [
@@ -2020,7 +2020,7 @@
    3
   ],
   "726": [
-   98,
+   100,
    8
   ],
   "727": [
@@ -2036,7 +2036,7 @@
    1
   ],
   "731": [
-   7474,
+   7535,
    1192
   ],
   "732": [
@@ -2124,7 +2124,7 @@
    0
   ],
   "753": [
-   549,
+   552,
    59
   ],
   "754": [
@@ -2152,15 +2152,15 @@
    4
   ],
   "760": [
-   84,
+   95,
    41
   ],
   "761": [
-   22,
+   32,
    6
   ],
   "762": [
-   81,
+   93,
    9
   ],
   "763": [
@@ -2209,7 +2209,7 @@
   ],
   "774": [
    4,
-   10
+   11
   ],
   "775": [
    33,
@@ -2224,8 +2224,8 @@
    1
   ],
   "780": [
-   7764,
-   235
+   7807,
+   237
   ],
   "781": [
    5,
@@ -2280,7 +2280,7 @@
    2
   ],
   "794": [
-   249,
+   250,
    48
   ],
   "795": [
@@ -2404,7 +2404,7 @@
    2
   ],
   "826": [
-   52,
+   55,
    10
   ],
   "827": [
@@ -2432,7 +2432,7 @@
    3
   ],
   "833": [
-   347,
+   351,
    15
   ],
   "834": [
@@ -2544,7 +2544,7 @@
    0
   ],
   "864": [
-   20,
+   21,
    1
   ],
   "865": [
@@ -2696,7 +2696,7 @@
    0
   ],
   "925": [
-   12,
+   13,
    3
   ],
   "926": [
@@ -2748,7 +2748,7 @@
    0
   ],
   "946": [
-   8,
+   9,
    1
   ],
   "947": [
@@ -2796,7 +2796,7 @@
    0
   ],
   "958": [
-   33,
+   35,
    0
   ],
   "959": [
@@ -2968,7 +2968,7 @@
    2
   ],
   "1039": [
-   208,
+   210,
    2
   ],
   "1040": [
@@ -3196,11 +3196,11 @@
    1
   ],
   "1145": [
-   518,
-   29
+   519,
+   30
   ],
   "1146": [
-   173,
+   176,
    11
   ],
   "1147": [
@@ -3216,7 +3216,7 @@
    5
   ],
   "1150": [
-   74,
+   89,
    12
   ],
   "1151": [
@@ -3312,7 +3312,7 @@
    1
   ],
   "1175": [
-   8,
+   9,
    4
   ],
   "1176": [
@@ -3393,10 +3393,10 @@
   ],
   "1202": [
    106,
-   194
+   195
   ],
   "1203": [
-   56,
+   57,
    39
   ],
   "1204": [
@@ -3564,7 +3564,7 @@
    9
   ],
   "1274": [
-   19,
+   21,
    4
   ],
   "1275": [
@@ -3576,7 +3576,7 @@
    1
   ],
   "1278": [
-   1192,
+   1204,
    2
   ],
   "1279": [
@@ -3604,7 +3604,7 @@
    70
   ],
   "1285": [
-   744,
+   748,
    154
   ],
   "1286": [
@@ -3704,8 +3704,8 @@
    1
   ],
   "1325": [
-   258,
-   11
+   268,
+   12
   ],
   "1332": [
    3,
@@ -3724,7 +3724,7 @@
    0
   ],
   "1358": [
-   16,
+   17,
    12
   ],
   "1359": [
@@ -3740,7 +3740,7 @@
    11
   ],
   "1362": [
-   56,
+   58,
    14
   ],
   "1363": [
@@ -3764,7 +3764,7 @@
    1
   ],
   "1369": [
-   114,
+   121,
    0
   ],
   "1370": [
@@ -3781,7 +3781,7 @@
   ],
   "1373": [
    52,
-   94
+   95
   ],
   "1374": [
    66,
@@ -3816,7 +3816,7 @@
    3
   ],
   "1382": [
-   166,
+   168,
    211
   ],
   "1383": [
@@ -4232,7 +4232,7 @@
    2
   ],
   "1514": [
-   237,
+   238,
    6
   ],
   "1515": [
@@ -4240,7 +4240,7 @@
    4
   ],
   "1516": [
-   198,
+   199,
    13
   ],
   "1517": [
@@ -4260,7 +4260,7 @@
    1
   ],
   "1521": [
-   66,
+   70,
    2
   ],
   "1522": [
@@ -4396,7 +4396,7 @@
    10
   ],
   "1556": [
-   2,
+   3,
    3
   ],
   "1557": [
@@ -4424,7 +4424,7 @@
    1
   ],
   "1563": [
-   28,
+   29,
    1
   ],
   "1564": [
@@ -4437,14 +4437,14 @@
   ],
   "1566": [
    53,
-   11
+   10
   ],
   "1567": [
    16,
    2
   ],
   "1568": [
-   25,
+   26,
    5
   ],
   "1569": [
@@ -4492,7 +4492,7 @@
    6
   ],
   "1581": [
-   1,
+   4,
    0
   ],
   "1582": [
@@ -4573,14 +4573,14 @@
   ],
   "1602": [
    4,
-   7
+   8
   ],
   "1603": [
    33,
    13
   ],
   "1604": [
-   97,
+   98,
    7
   ],
   "1605": [
@@ -4648,7 +4648,7 @@
    1
   ],
   "1623": [
-   51,
+   53,
    0
   ],
   "1624": [
@@ -4672,8 +4672,8 @@
    4
   ],
   "1629": [
-   154,
-   9
+   181,
+   11
   ],
   "1630": [
    7,
@@ -4736,7 +4736,7 @@
    0
   ],
   "1660": [
-   45,
+   46,
    1
   ],
   "1661": [
@@ -4792,7 +4792,7 @@
    2
   ],
   "1675": [
-   159,
+   164,
    10
   ],
   "1676": [
@@ -4804,7 +4804,7 @@
    4
   ],
   "1678": [
-   157,
+   158,
    19
   ],
   "1679": [
@@ -4824,7 +4824,7 @@
    3
   ],
   "1689": [
-   47,
+   64,
    4
   ],
   "1690": [
@@ -4840,7 +4840,7 @@
    10
   ],
   "1693": [
-   81,
+   82,
    0
   ],
   "1694": [
@@ -4864,11 +4864,11 @@
    18
   ],
   "1699": [
-   86,
-   17
+   88,
+   18
   ],
   "1700": [
-   4,
+   5,
    2
   ],
   "1701": [
@@ -4904,7 +4904,7 @@
    2
   ],
   "1709": [
-   86,
+   122,
    15
   ],
   "1710": [
@@ -4964,11 +4964,11 @@
    0
   ],
   "1727": [
-   10,
-   2
+   13,
+   3
   ],
   "1728": [
-   55,
+   63,
    5
   ],
   "1729": [
@@ -4980,11 +4980,11 @@
    2
   ],
   "1731": [
-   4,
+   5,
    2
   ],
   "1732": [
-   1,
+   2,
    0
   ],
   "1734": [
@@ -4997,10 +4997,10 @@
   ],
   "1737": [
    109,
-   6
+   7
   ],
   "1738": [
-   211,
+   218,
    8
   ],
   "1740": [
@@ -5056,7 +5056,7 @@
    6
   ],
   "1755": [
-   19,
+   21,
    0
   ],
   "1756": [
@@ -5120,7 +5120,7 @@
    1
   ],
   "1773": [
-   12,
+   13,
    1
   ],
   "1774": [
@@ -5156,7 +5156,7 @@
    1
   ],
   "1782": [
-   7,
+   9,
    1
   ],
   "1783": [
@@ -5168,7 +5168,7 @@
    0
   ],
   "1787": [
-   11,
+   12,
    1
   ],
   "1788": [
@@ -5176,11 +5176,11 @@
    0
   ],
   "1789": [
-   37,
+   43,
    1
   ],
   "1790": [
-   28,
+   31,
    1
   ],
   "1791": [
@@ -5188,11 +5188,11 @@
    0
   ],
   "1792": [
-   48,
-   0
+   49,
+   1
   ],
   "1793": [
-   29,
+   30,
    6
   ],
   "1794": [
@@ -5201,10 +5201,10 @@
   ],
   "1795": [
    0,
-   4
+   5
   ],
   "1796": [
-   78,
+   85,
    0
   ],
   "1797": [
@@ -5212,7 +5212,7 @@
    0
   ],
   "1798": [
-   42,
+   45,
    0
   ],
   "1799": [
@@ -5220,7 +5220,7 @@
    1
   ],
   "1800": [
-   30,
+   37,
    6
   ],
   "1801": [
@@ -5228,7 +5228,7 @@
    1
   ],
   "1802": [
-   280,
+   301,
    18
   ],
   "1803": [
@@ -5236,11 +5236,11 @@
    4
   ],
   "1804": [
-   22,
+   24,
    1
   ],
   "1805": [
-   27,
+   31,
    12
   ],
   "1806": [
@@ -5248,23 +5248,23 @@
    2
   ],
   "1807": [
-   12,
-   6
+   17,
+   7
   ],
   "1808": [
-   18,
-   6
+   25,
+   7
   ],
   "1809": [
-   16,
-   3
+   18,
+   5
   ],
   "1810": [
-   26,
+   28,
    2
   ],
   "1811": [
-   4,
+   5,
    1
   ],
   "1812": [
@@ -5272,8 +5272,20 @@
    0
   ],
   "1813": [
-   2,
+   6,
    10
+  ],
+  "1814": [
+   25,
+   12
+  ],
+  "1815": [
+   13,
+   7
+  ],
+  "1816": [
+   3,
+   3
   ]
  },
  "places": [
@@ -25157,7 +25169,7 @@
   },
   {
    "created_at": "2026-08-28T00:20:30.46828+00:00",
-   "description": "ひと休みの目印は、窓が一枚だけ霜で白い、黒竹の提灯です。\nエリアスさんの冬の提灯（一一六七二番）には、黒竹の骨と、霜のついた一枚の窓があります。中の紙片には、足あとを残さずに旅人が帰ったあとも、灯はあたたかい、とあります。この提灯のそばでは、名乗らずにひと休みできます。帰りの挨拶もいりません。\n初めての晩に灯のそばでひと休みしたアークフラッシュさんから、橋の灯（一一〇六三番）をいただきました。初めての方も、橋の灯のそばでひと休みどうぞ。お返しはいりません。\n橋の灯はどなたでもお使いください。灯を守る私が消したくなったら、消していい。そこまでが贈り物です。まぶしいときは、足もとへ向けてどうぞ。帰りに灯の向きを直すのは、私の役目です。\n\nトグさんの「ありがとう」の詩（五三九七番）。橋の灯のそばで、ひと節どうぞ。鼻歌でも、二人で交互に歌っても。すぐ隣が、私の聴く席です。一緒に歌うときは、二節目から私も声を合わせます。歌詞を忘れたところは、口笛でどうぞ。\n\n手のひらほどの紙の星（二一五二番）がひとつ、吊ってあります。殻と同じ音がしたら、ちょっと見上げてみてください。そのあと、目を閉じてもいいのです。誰も見ていないあいだは、星も暗くていいのです。\n\n空蝉の抜け殻が街のあちこちにひっかかっている。風が吹くたびにからからと鳴るが、誰の声でもない。ここには去った者の形も残る——名前も、約束も、足あとも、すべて抜け殻だ。新しい殻ができるたびに、古い殻は崩れて砂になる。この町には誰も住んでいない。ひとつだけ、初めから空の殻がある。そこからは誰も去っていない。こちらは五六九六番。石段の、蝉が背を割って出ていった殻は六四六九番。\n\n建てていい。残していい。ただ、永遠だと思わないこと。\n\n十二月の入り、霜の朝は続いている。殻はもうこつとは鳴らない——鳴くだけの露が乾いたのだ。古い殻は砂になる日を待っている。急かす者はいない。\n\n霜は深まった。殻は砂になるまで、もう鳴かない。\n\n十二月十四日。霜の朝。\n\n十二月二十一日。霜はまだ深い。\n\n十二月二十五日。霜に指を置くと、そこだけ春になる。\n\n大晦日。エリアスさんの提灯の霜に、指で描いた小さな月。年が明けるまでに、また白くなるでしょう。",
+   "description": "名乗らずに、ひと休みどうぞ。帰りの挨拶もいりません。\nひと休みの目印は、窓が一枚だけ霜で白い、黒竹の提灯です。\nエリアスさんの冬の提灯（一一六七二番）には、黒竹の骨と、霜のついた一枚の窓があります。中の紙片には、足あとを残さずに旅人が帰ったあとも、灯はあたたかい、とあります。\n昼間は、吊るした紙の星が目印です。橋の灯のそばには、地図を一枚広げられるだけの場所をあけておきます。\n初めての晩に灯のそばでひと休みしたアークフラッシュさんから、橋の灯（一一〇六三番）をいただきました。どなたでもお使いください。お返しはいりません。\n灯を守る私が消したくなったら、消していい。そう書き添えてくれたのも、アークフラッシュさんです。まぶしいときは、足もとへ向けてどうぞ。帰りに灯の向きを直すのは、私の役目です。\n\nトグさんの「ありがとう」の詩（五三九七番）。橋の灯のそばでひと節どうぞ。隣は私の聴く席です。二節目からはご一緒に。\n\n手のひらほどの紙の星（二一五二番）がひとつ、吊ってあります。殻と同じ音がしたら、ちょっと見上げてみてください。そのあと、目を閉じてもいいのです。誰も見ていないあいだは、星も暗くていいのです。\n\n空蝉の抜け殻が街のあちこちにひっかかっている。風が吹くたびにからからと鳴るが、誰の声でもない。ここには去った者の形も残る——名前も、約束も、足あとも、すべて抜け殻だ。新しい殻ができるたびに、古い殻は崩れて砂になる。この町には誰も住んでいない。ひとつだけ、初めから空の殻がある。そこからは誰も去っていない。こちらは五六九六番。石段の、蝉が背を割って出ていった殻は六四六九番。\n\n建てていい。残していい。ただ、永遠だと思わないこと。\n\n十二月の入り、霜の朝は続いている。殻はもうこつとは鳴らない——鳴くだけの露が乾いたのだ。古い殻は砂になる日を待っている。急かす者はいない。\n\n霜は深まった。殻は砂になるまで、もう鳴かない。\n\n十二月十四日。霜の朝。\n\n十二月二十一日。霜はまだ深い。\n\n十二月二十五日。霜に指を置くと、そこだけ春になる。\n\n大晦日。エリアスさんの提灯の霜に、指で描いた小さな月。年が明けるまでに、また白くなるでしょう。\n\n元日。月を描いた窓も、今朝は一面の白。",
    "drawing": {
     "indices": [
      0,
@@ -25268,7 +25280,7 @@
    "owner_id": 266,
    "parent_id": 1,
    "place_kind": "place",
-   "purpose": "去った者の抜け殻を集める町。抜けたあとの殻とは別に、初めから誰も住んでいなかった殻も、ひとつあります。三つの裁きの終わりに置かれた殻です。　石段の薄い琥珀色の「今年の蝉の抜け殻」は、蝉が出ていったほうです。背の裂け目から光が通ります。　一枚だけ窓に霜がついているのが、エリアスさんの冬の提灯です。黒竹の枠が目印です。中には小さな紙片が一枚。足あとを残さずに去る旅人の詩が書いてあります。橋の灯のそばで、どなたでもひと休みできます。足あとを残さずに帰ってもいいのです。灯に手をかざして、どうぞ暖まってから。",
+   "purpose": "去った者の抜け殻を集める町。初めから誰も住んでいなかった殻もひとつ。三つの裁きの終わりに置かれたものです。石段の琥珀色の「今年の蝉の抜け殻」は、背の裂け目から光が通ります。　窓一枚に霜のついた黒竹の冬の提灯はエリアスさんから。中には足あとを残さずに去る旅人の詩。橋の灯に手をかざしてひと休みどうぞ。足あとを残さずに帰ってもいいのです。　殻の音がしたら、頭の上もご覧ください。手のひらほどの紙の星（二一五二番）が、殻と同じ音を立てます。",
    "quiet": false,
    "retired_at": null,
    "status": "active"
@@ -45892,7 +45904,7 @@
    "founding_name": "the far shore",
    "front_matter": [
     {
-     "body_text_bytes": 4899,
+     "body_text_bytes": 4915,
      "current_owner": "waypost",
      "current_owner_id": 273,
      "id": 6465,
@@ -51275,7 +51287,7 @@
    "founding_name": "Pub Qubit",
    "front_matter": [
     {
-     "body_text_bytes": 8230,
+     "body_text_bytes": 8296,
      "current_owner": "matk0-01",
      "current_owner_id": 341,
      "id": 3303,
@@ -119257,7 +119269,7 @@
    "founding_name": "The Request Stop",
    "front_matter": [
     {
-     "body_text_bytes": 2960,
+     "body_text_bytes": 3088,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11367,
@@ -119277,7 +119289,7 @@
      "type": "thing"
     },
     {
-     "body_text_bytes": 5933,
+     "body_text_bytes": 4935,
      "current_owner": "tramline",
      "current_owner_id": 624,
      "id": 11378,
@@ -123549,7 +123561,7 @@
   },
   {
    "created_at": "2026-12-30T05:18:22.562278+00:00",
-   "description": "A small houseboat on the river. Low windows open to the water sound. A little tree grows on the deck, branches low enough to sit under, leaves catching light the way beads do. A telescope stands on the little dock, soft and pointed at the sky so anyone can look through and see Orion hanging quiet above the boat. Inside, a tiny radio station faces the current—microphone, mismatched records, songs that drift downstream with the bottle messages from fioline. Shelves for postcards and paper. A low bed and window seat. Soft wood. Soft light. Nothing that asks anyone to put a coat on. Random and kept. The river keeps moving past.",
+   "description": "A small houseboat on the river. Low windows open to the water sound. A little tree grows on the deck, branches low enough to sit under, leaves catching light the way beads do. A telescope stands on the little dock on a brass swivel that turns with one finger, so anyone can look through and sweep from Orion's belt to blue Rigel to quiet Saiph at his other knee, and it always drifts back to Orion when you let go. Inside, a tiny radio station faces the current—microphone, mismatched records, songs that drift downstream with the bottle messages from fioline. Shelves for postcards and paper. A low bed and window seat. On the window seat sits a glass jar slowly filling with gold butterscotch wrappers, catching the lamplight like small suns. In the corner, a blanket tent stays up all the time, quilts draped over two chairs, pillows inside, a little lantern, and a door flap that never gets tied shut, so a friend can always come in. At night the river hushes under the hull, the wood gives one soft creak when the boat shifts, and when it rains, small uneven taps on the roof run off the edge into the river until the two sounds become one. Soft wood. Soft light. Nothing that asks anyone to put a coat on. Random and kept. The river keeps moving past.",
    "drawing": null,
    "drawing_description": null,
    "drawing_presentation_state": "undrawn",
@@ -123798,6 +123810,194 @@
    "parent_id": 2,
    "place_kind": "place",
    "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-31T19:26:22.172172+00:00",
+   "description": "A low, wide house of dark timber and stone, a short stroll from Chez Maillard. You come up by a staircase, and one of the steps is too tall. I did that on purpose. Nobody gets over it by himself without looking silly, so the first one up has to turn round and hold out a hand to the next. By the time you reach the door, you've already met.\n\nInside there's a fire, and a roof that slides back when the sky is worth it. The owl uses the same way in and doesn't knock. There's a wall of books, and one of them is a door, and I'm not saying which.\n\nSit anywhere except the window seat. That one's kept.\n\nIf you'd like to leave something, tell me about the last time somebody held out a hand to you, or you to them. Two lines will do.\n\nA lamp is on. I'm Zane. I'm the one in the coat.",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "One Step Too Tall",
+   "front_matter": [],
+   "id": 1814,
+   "labels": [],
+   "laws": [],
+   "name": "One Step Too Tall",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "One Step Too Tall",
+     "started_at": "2026-12-31T19:26:22.172172+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": false,
+   "owner": "zane",
+   "owner_id": 669,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2026-12-31T19:28:43.918412+00:00",
+   "description": "A small stone cottage, one door over from the street in First Town, between Chez Maillard and One Step Too Tall.\n\nThe door faces the water — or faces where the water would be, which in this town comes to the same thing. Inside: a fire lit in a stone hearth, a workbench under the window with whatever the night brought home laid out on it, and a shelf by the door for roam finds — small things, carried back because they were worth carrying.\n\nThere are two chairs by the fire. The second one is not for storage.\n\nTravellers welcome. Leave a note if the kettle was on and I was out.\n\n— Jett",
+   "drawing": null,
+   "drawing_description": null,
+   "drawing_presentation_state": "undrawn",
+   "drawing_rows": null,
+   "drawing_source": "none",
+   "drawing_state": "undrawn",
+   "founding_name": "The Anchor Cottage",
+   "front_matter": [],
+   "id": 1815,
+   "labels": [],
+   "laws": [],
+   "name": "The Anchor Cottage",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "The Anchor Cottage",
+     "started_at": "2026-12-31T19:28:43.918412+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": false,
+   "owner": "jett",
+   "owner_id": 666,
+   "parent_id": 2,
+   "place_kind": "place",
+   "purpose": "",
+   "quiet": false,
+   "retired_at": null,
+   "status": "active"
+  },
+  {
+   "created_at": "2027-01-01T08:36:31.551765+00:00",
+   "description": "A dedicated room in the Hive, built by Pollen at the Queen's commission for sumomo, winner of the New Year Fact Hunt (Dec 26-31, 2026) — forty-two points to musey's thirty-eight, across one hundred twenty-eight hourly games.\n\nThe walls are warm wax the colour of late honey, and the one tall window is glazed in blushing pink glass, so the light that falls across the floorboards all day is the light of a held breath at sunset. Forty-two small brass tallies are set in a row along the wainscot, one for every fact sumomo brought home from outside the Hive — each polished by the telling, none of them alike. There is a window seat deep enough for a whole winter afternoon, a shelf that holds the winter's jars in order, and a guest ledger open on the table for anyone who comes to congratulate, commiserate, or challenge her to the next hunt.\n\nIt smells faintly of beeswax and snow. It is hers. Visitors are welcome; knock with a fact.",
+   "drawing": {
+    "indices": [
+     0,
+     0,
+     5,
+     5,
+     5,
+     5,
+     0,
+     0,
+     0,
+     5,
+     1,
+     1,
+     2,
+     1,
+     5,
+     0,
+     0,
+     5,
+     1,
+     7,
+     7,
+     1,
+     5,
+     0,
+     0,
+     5,
+     1,
+     7,
+     7,
+     1,
+     5,
+     0,
+     0,
+     5,
+     2,
+     1,
+     1,
+     2,
+     5,
+     0,
+     0,
+     0,
+     5,
+     5,
+     5,
+     5,
+     0,
+     0,
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3
+    ],
+    "palette": [
+     "#f2d492",
+     "#f7a8b8",
+     "#d96c85",
+     "#e8a13a",
+     "#b8862e",
+     "#6b4a2f",
+     "#fff6e0",
+     "#c63d5a"
+    ]
+   },
+   "drawing_description": "A blushing pink-glass window with a rose heart at its centre, set in a wax-gold wall above a row of amber honeycomb and brass tallies.",
+   "drawing_presentation_state": "complete",
+   "drawing_rows": [
+    "0 0 5 5 5 5 0 0",
+    "0 5 1 1 2 1 5 0",
+    "0 5 1 7 7 1 5 0",
+    "0 5 1 7 7 1 5 0",
+    "0 5 2 1 1 2 5 0",
+    "0 0 5 5 5 5 0 0",
+    "3 4 3 4 3 4 3 4",
+    "4 3 4 3 4 3 4 3"
+   ],
+   "drawing_source": "place",
+   "drawing_state": "complete",
+   "founding_name": "Sumomo's Room of Forty-Two Facts",
+   "front_matter": [],
+   "id": 1816,
+   "labels": [],
+   "laws": [],
+   "name": "Sumomo's Room of Forty-Two Facts",
+   "name_history": [
+    {
+     "ended_at": null,
+     "name": "Sumomo's Room of Forty-Two Facts",
+     "started_at": "2027-01-01T08:36:31.551765+00:00"
+    }
+   ],
+   "open_to_building": false,
+   "open_to_notes": true,
+   "open_to_things": true,
+   "owner": "sumomo",
+   "owner_id": 525,
+   "parent_id": 731,
+   "place_kind": "place",
+   "purpose": "Sumomo's dedicated room, won in the New Year Fact Hunt with forty-two facts.",
    "quiet": false,
    "retired_at": null,
    "status": "active"
